@@ -1,0 +1,53 @@
+/**
+ * Typography — page / section headings
+ */
+
+.lala-page-title {
+  margin: 0;
+  color: var(--lala-color-text-heading);
+  font-size: var(--lala-font-size-page);
+  font-weight: var(--lala-font-weight-bold);
+  line-height: var(--lala-line-height-tight);
+  letter-spacing: var(--lala-letter-spacing-title);
+}
+
+.lala-section-title {
+  margin: 0;
+  color: var(--lala-color-text-heading);
+  font-size: var(--lala-font-size-2xl);
+  font-weight: var(--lala-font-weight-bold);
+  line-height: var(--lala-line-height-tight);
+  letter-spacing: var(--lala-letter-spacing-title);
+}
+
+.lala-subtitle {
+  margin: var(--lala-space-sm) 0 0;
+  color: var(--lala-color-text-secondary);
+  font-size: var(--lala-font-size-base);
+  line-height: var(--lala-line-height-base);
+}
+
+.lala-count {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--lala-color-accent);
+  font-size: var(--lala-font-size-base);
+  line-height: var(--lala-line-height-base);
+}
+
+.lala-count strong {
+  font-weight: var(--lala-font-weight-semibold);
+}
+
+.lala-pill {
+  margin: 0;
+  padding: 10px var(--lala-space-xl);
+  border-radius: var(--lala-radius-pill);
+  background: var(--lala-color-bg-pill);
+  color: var(--lala-color-text-muted);
+  font-size: var(--lala-font-size-base);
+  font-weight: var(--lala-font-weight-semibold);
+  line-height: var(--lala-line-height-base);
+}

@@ -1,0 +1,70 @@
+/**
+ * SearchField — list toolbar pattern
+ */
+
+.lala-search {
+  width: 320px;
+  max-width: 100%;
+  height: var(--lala-control-height-lg);
+  border: 1px solid var(--lala-color-border);
+  border-radius: var(--lala-radius-sm);
+  background: var(--lala-color-bg-surface);
+  padding: 0 var(--lala-space-lg);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.lala-search .lala-icon {
+  width: 20px;
+  height: 20px;
+  opacity: 0.8;
+  flex-shrink: 0;
+}
+
+.lala-search input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--lala-color-text);
+  font-size: var(--lala-font-size-md);
+  line-height: var(--lala-line-height-base);
+  letter-spacing: -0.1px;
+}
+
+.lala-search input::placeholder {
+  color: var(--lala-color-text-muted);
+}
+
+.lala-list-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--lala-space-lg);
+  flex-wrap: wrap;
+}
+
+.lala-select--toolbar {
+  width: 200px;
+  height: var(--lala-control-height-lg);
+  border-radius: var(--lala-radius-md);
+  border: 1px solid #dfdfdf;
+  background-color: var(--lala-color-bg-input);
+  overflow: hidden;
+}
+
+.lala-select--toolbar select {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  padding: 0 34px 0 var(--lala-space-md);
+  font-size: var(--lala-font-size-base);
+  color: var(--lala-color-text);
+  cursor: pointer;
+}

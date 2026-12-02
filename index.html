@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>정소리 — Frontend Developer</title>
+    <meta
+      name="description"
+      content="관리자 프로그램부터 브랜드 웹사이트까지. 가게 브랜딩과 연결되는 프론트엔드를 만듭니다. 정소리."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="정소리" />
+    <meta property="og:title" content="정소리 — Frontend Developer" />
+    <meta
+      property="og:description"
+      content="관리자 프로그램부터 브랜드 웹사이트까지. 가게 브랜딩과 연결되는 프론트엔드를 만듭니다."
+    />
+    <meta property="og:url" content="https://lala-portfolio.vercel.app/" />
+    <meta
+      property="og:image"
+      content="https://lala-portfolio.vercel.app/images/og.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="정소리 — Frontend Developer" />
+    <meta
+      name="twitter:image"
+      content="https://lala-portfolio.vercel.app/images/og.png"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-logo" href="#top">정소리</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-name">
+        <div class="hero__copy">
+          <p class="hero__role">Frontend Developer</p>
+          <p class="hero__name" id="hero-name">정소리</p>
+          <h1 class="hero__headline">
+            관리자 프로그램부터 브랜드 웹까지,<br />
+            가게와 연결되는 화면을 만듭니다.
+          </h1>
+          <p class="hero__lede">
+            밀도 높은 운영 도구와, 브랜딩이 선명한 웹사이트를 설계하고 구현합니다.<br />
+            가게의 톤이 화면까지 이어지도록 맞춥니다.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#work">작품 보기</a>
+            <a class="btn btn--ghost" href="#contact">연락하기</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero-stage">
+            <div class="hero-stage__canvas"></div>
+            <div class="hero-stage__app">
+              <div class="hero-stage__head">
+                <div>
+                  <p class="hero-stage__kicker">Lala Admin</p>
+                  <p class="hero-stage__title">Projects</p>
+                </div>
+                <div class="hero-stage__tabs">
+                  <span class="is-active">All</span>
+                  <span>Active</span>
+                  <span>Done</span>
+                </div>
+              </div>
+
+              <div class="hero-stage__toolbar">
+                <p class="hero-stage__count">Total <strong>8</strong></p>
+                <span class="hero-stage__search">Search name</span>
+              </div>
+
+              <div class="hero-stage__stats">
+                <div class="hero-stage__stat">
+                  <span class="hero-stage__stat-label">
+                    <i class="hero-stage__dot hero-stage__dot--active"></i>
+                    In Progress
+                  </span>
+                  <strong class="hero-stage__stat-value">3</strong>
+                </div>
+                <div class="hero-stage__stat">
+                  <span class="hero-stage__stat-label">
+                    <i class="hero-stage__dot hero-stage__dot--done"></i>
+                    Completed
+                  </span>
+                  <strong class="hero-stage__stat-value">5</strong>
+                </div>
+                <div class="hero-stage__stat">
+                  <span class="hero-stage__stat-label">
+                    <i class="hero-stage__dot hero-stage__dot--total"></i>
+                    Total
+                  </span>
+                  <strong class="hero-stage__stat-value">8</strong>
+                </div>
+              </div>
+
+              <div class="hero-stage__form">
+                <div class="hero-stage__row">
+                  <span class="hero-stage__label">Name</span>
+                  <span class="hero-stage__field">Website Redesign</span>
+                </div>
+                <div class="hero-stage__row">
+                  <span class="hero-stage__label">Category</span>
+                  <span class="hero-stage__field">Brand site</span>
+                </div>
+                <div class="hero-stage__actions">
+                  <span class="hero-stage__pill hero-stage__pill--save">Save</span>
+                  <span class="hero-stage__pill hero-stage__pill--add">Add</span>
+                </div>
+              </div>
+
+              <div class="hero-stage__table">
+                <div class="hero-stage__tr hero-stage__tr--head">
+                  <span>Item</span><span>Owner</span><span>Status</span>
+                </div>
+                <div class="hero-stage__tr">
+                  <span>Website Redesign</span><span>Acme</span>
+                  <span class="hero-stage__status hero-stage__status--active">In Progress</span>
+                </div>
+                <div class="hero-stage__tr">
+                  <span>Mobile App</span><span>Northwind</span>
+                  <span class="hero-stage__status hero-stage__status--done">Completed</span>
+                </div>
+                <div class="hero-stage__tr">
+                  <span>Analytics</span><span>Acme</span>
+                  <span class="hero-stage__status hero-stage__status--pending">Pending</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work" id="work" aria-labelledby="work-title">
+        <div class="section__head">
+          <h2 id="work-title">Selected work</h2>
+          <p>운영 도구부터, 브랜드가 드러나는 웹까지.</p>
+        </div>
+
+        <ul class="work-list">
+<li>
+            <a class="work-item" href="#case-lala-system">
+              <span class="work-item__meta">
+                <span class="work-item__index">01</span>
+                <span class="work-item__tag">Design system</span>
+              </span>
+              <h3 class="work-item__title">Lala Admin</h3>
+              <p class="work-item__desc">
+                데이터 밀도 높은 어드민용 Layer-1 DS. 토큰, FormGrid, AG Grid,
+                차트, 카탈로그 프리뷰.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--portfolio">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2.5 3.5h11a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1Zm1.2 2.2v1.2h3.2V5.7H3.7Zm0 2.4v1.2h5.5V8.1H3.7Zm0 2.4v1.2h4.1v-1.2H3.7Z"/></svg>
+                  개인 포트폴리오
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-dongjin">
+              <span class="work-item__meta">
+                <span class="work-item__index">02</span>
+                <span class="work-item__tag">MES UI</span>
+              </span>
+              <h3 class="work-item__title">동진MES</h3>
+              <p class="work-item__desc">
+                제조 현장용 MES 화면. 로그인·입고 등 모바일 친화 페이지 UI.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--ended">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+                  종료
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-asan">
+              <span class="work-item__meta">
+                <span class="work-item__index">03</span>
+                <span class="work-item__tag">Hospital admin</span>
+              </span>
+              <h3 class="work-item__title">아산병원바이오솔루션</h3>
+              <p class="work-item__desc">
+                서울아산병원 바이오 솔루션 관련 관리 화면. 로그인 첫 화면으로
+                소개합니다.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--ended">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+                  종료
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-dqm">
+              <span class="work-item__meta">
+                <span class="work-item__index">04</span>
+                <span class="work-item__tag">Data quality</span>
+              </span>
+              <h3 class="work-item__title">dqm_dashboard</h3>
+              <p class="work-item__desc">
+                데이터 품질 평가·이슈를 테이블로 보는 대시보드 UI.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--ended">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+                  종료
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-antoadmin">
+              <span class="work-item__meta">
+                <span class="work-item__index">05</span>
+                <span class="work-item__tag">Admin · Figma</span>
+              </span>
+              <h3 class="work-item__title">antoAdmin</h3>
+              <p class="work-item__desc">
+                Anto Resort 관리자. UI 구현과 함께 Figma로 디자인 수정도
+                진행했습니다.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--ended">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+                  종료
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-crotree">
+              <span class="work-item__meta">
+                <span class="work-item__index">06</span>
+                <span class="work-item__tag">Admin product</span>
+              </span>
+              <h3 class="work-item__title">crotree</h3>
+              <p class="work-item__desc">
+                Next.js 기반 관리자 UI. 리스트·상세·폼 패턴의 원천이 된 제품
+                화면.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--ended">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+                  종료
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-enterprise">
+              <span class="work-item__meta">
+                <span class="work-item__index">07</span>
+                <span class="work-item__tag">Full product</span>
+              </span>
+              <h3 class="work-item__title">전사관리시스템</h3>
+              <p class="work-item__desc">
+                프로젝트·회계·회의록·지원사업을 묶은 통합 관리 도구. 설치부터
+                사용까지 문서화.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--live">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm-.1 3.2v4.1l3.4 2.05.75-1.25-2.65-1.58V4.7H7.9Z"/></svg>
+                  운영 중
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-lalaland">
+              <span class="work-item__meta">
+                <span class="work-item__index">08</span>
+                <span class="work-item__tag">Brand site</span>
+              </span>
+              <h3 class="work-item__title">lalaland</h3>
+              <p class="work-item__desc">
+                사진이 브랜드가 되는 미니멀 웹. 시리즈 아카이브로 톤을 유지하는
+                구조.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--live">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm-.1 3.2v4.1l3.4 2.05.75-1.25-2.65-1.58V4.7H7.9Z"/></svg>
+                  운영 중
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-padang">
+              <span class="work-item__meta">
+                <span class="work-item__index">09</span>
+                <span class="work-item__tag">Mobile-first</span>
+              </span>
+              <h3 class="work-item__title">파당요가</h3>
+              <p class="work-item__desc">
+                모바일 반응형으로 제작한 요가 루틴 웹. 언제 어디서나 쓰기 쉬운
+                플로우와 터치 UI.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--live">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm-.1 3.2v4.1l3.4 2.05.75-1.25-2.65-1.58V4.7H7.9Z"/></svg>
+                  운영 중
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-hyogapila">
+              <span class="work-item__meta">
+                <span class="work-item__index">10</span>
+                <span class="work-item__tag">Local brand</span>
+              </span>
+              <h3 class="work-item__title">중문요가원 → 바디올로지 제주</h3>
+              <p class="work-item__desc">
+                제주 와서 개인적으로 만든 요가원 소개. Notion으로 시작 후
+                아임웹 사이트까지.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--live">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm-.1 3.2v4.1l3.4 2.05.75-1.25-2.65-1.58V4.7H7.9Z"/></svg>
+                  운영 중
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-jejubank">
+              <span class="work-item__meta">
+                <span class="work-item__index">11</span>
+                <span class="work-item__tag">Bank publishing</span>
+              </span>
+              <h3 class="work-item__title">제주은행 · JBANK</h3>
+              <p class="work-item__desc">
+                JBANK 모바일 뱅킹·제주은행 홈페이지 퍼블리싱 운영
+                (2023.10–2025.06).
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--ended">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+                  종료
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-soland">
+              <span class="work-item__meta">
+                <span class="work-item__index">12</span>
+                <span class="work-item__tag">Early portfolio</span>
+              </span>
+              <h3 class="work-item__title">Soland</h3>
+              <p class="work-item__desc">
+                초창기 개인 포트폴리오 사이트. GitHub Pages로 공개 중.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--live">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm-.1 3.2v4.1l3.4 2.05.75-1.25-2.65-1.58V4.7H7.9Z"/></svg>
+                  운영 중
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-dial070">
+              <span class="work-item__meta">
+                <span class="work-item__index">13</span>
+                <span class="work-item__tag">First React</span>
+              </span>
+              <h3 class="work-item__title">DIAL070 PBX</h3>
+              <p class="work-item__desc">
+                처음으로 React로 만든 통합 PBX 어드민. Ant Design 마크업,
+                공개 URL 없이 로그인 첫 화면으로 소개합니다.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--ended">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+                  종료
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-maltalk-note">
+              <span class="work-item__meta">
+                <span class="work-item__index">14</span>
+                <span class="work-item__tag">Video chat</span>
+              </span>
+              <h3 class="work-item__title">말톡노트 화상채팅</h3>
+              <p class="work-item__desc">
+                다이얼커뮤니케이션즈 WebRTC 화상채팅 서비스. FAQ·운영 UI 담당.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--ended">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+                  종료
+                </span>
+              </span>
+            </a>
+          </li>
+<li>
+            <a class="work-item" href="#case-maaltalk">
+              <span class="work-item__meta">
+                <span class="work-item__index">15</span>
+                <span class="work-item__tag">Company site</span>
+              </span>
+              <h3 class="work-item__title">다이얼 · Maaltalk 홈</h3>
+              <p class="work-item__desc">
+                다이얼커뮤니케이션즈 회사 소개 홈. 현재 공개 사이트와 달라
+                라이브 연결은 하지 않습니다.
+              </p>
+              <span class="work-item__aside">
+                <span class="status-pill status-pill--ended">
+                  <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+                  종료
+                </span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section cases" aria-label="Case studies">
+        <article class="case" id="case-lala-system">
+          <span class="status-pill status-pill--portfolio case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2.5 3.5h11a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1Zm1.2 2.2v1.2h3.2V5.7H3.7Zm0 2.4v1.2h5.5V8.1H3.7Zm0 2.4v1.2h4.1v-1.2H3.7Z"/></svg>
+            개인 포트폴리오
+          </span>
+          <p class="case__eyebrow">01 — Design system</p>
+          <h2 class="case__title">Lala Admin</h2>
+          <p class="case__lede">
+            제품 앱 셸이 아니라, 여러 어드민이 공유할 수 있는 컴포넌트
+            카탈로그. 중립적인 back-office 패턴만 남겼습니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Design · CSS system · Catalog</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>CSS tokens · AG Grid · Chart.js</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>FormGrid · dual-action buttons · data tables</dd>
+            </div>
+          </dl>
+          <ul class="case__points">
+            <li>Save(green) / Add(blue) / Delete(coral) intent 분리</li>
+            <li>가로형 FormGrid · 라벨 컬럼 · 읽기 전용 ControlText</li>
+            <li>Cursor rules로 토큰·클래스 계약 문서화</li>
+          </ul>
+          <div class="case__actions">
+            <a class="btn btn--primary" href="/work/lala-system/preview/" target="_blank" rel="noopener">라이브 카탈로그</a>
+          </div>
+        </article>
+
+<article class="case" id="case-dongjin">
+          <span class="status-pill status-pill--ended case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+            종료
+          </span>
+          <p class="case__eyebrow">02 — MES UI</p>
+          <h2 class="case__title">동진MES</h2>
+          <p class="case__lede">
+            제조 실행(MES)용 화면 세트. 로그인·입고·알람 등 현장 기기에서
+            쓰기 쉬운 밀도의 UI를 구현했습니다. 공개 URL이 없어 로그인 첫
+            화면으로 소개합니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Frontend · page UI</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Vite · React · CSS</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Field-ready forms · navigation</dd>
+            </div>
+          </dl>
+          <figure class="case__screen case__screen--phone">
+            <img
+              src="images/dongjin-mes-login.png"
+              alt="동진MES 로그인 첫 화면 (모바일)"
+              width="390"
+              height="844"
+              loading="lazy"
+            />
+            <figcaption>모바일 로그인 첫 화면 (라이브 URL 없음)</figcaption>
+          </figure>
+        </article>
+
+<article class="case" id="case-asan">
+          <span class="status-pill status-pill--ended case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+            종료
+          </span>
+          <p class="case__eyebrow">03 — Hospital admin</p>
+          <h2 class="case__title">아산병원바이오솔루션</h2>
+          <p class="case__lede">
+            서울아산병원 바이오 솔루션 관련 관리 화면. 브랜드가 드러나는
+            로그인부터 품질 규칙 조회까지 이어지는 UI를 담당했습니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Frontend · admin UI</dd>
+            </div>
+            <div>
+              <dt>Type</dt>
+              <dd>Hospital / bio ops</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Branded login · rules tables</dd>
+            </div>
+          </dl>
+          <figure class="case__screen">
+            <img
+              src="images/dqm-login.png"
+              alt="아산병원바이오솔루션 로그인 첫 화면"
+              width="1440"
+              height="900"
+              loading="lazy"
+            />
+            <figcaption>서울아산병원 브랜딩 로그인 (라이브 URL 없음)</figcaption>
+          </figure>
+        </article>
+
+<article class="case" id="case-dqm">
+          <span class="status-pill status-pill--ended case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+            종료
+          </span>
+          <p class="case__eyebrow">04 — Data quality</p>
+          <h2 class="case__title">dqm_dashboard</h2>
+          <p class="case__lede">
+            데이터 품질 평가 결과·이슈를 필터·페이지네이션이 있는 테이블로
+            다루는 대시보드. 밀도 높은 back-office 패턴 작업입니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Frontend · dashboard UI</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Tables · filters · QA results</dd>
+            </div>
+            <div>
+              <dt>Type</dt>
+              <dd>Data quality ops</dd>
+            </div>
+          </dl>
+          <figure class="case__screen">
+            <img
+              src="images/dqm-dashboard.png"
+              alt="dqm_dashboard 품질평가 결과 화면"
+              width="1440"
+              height="900"
+              loading="lazy"
+            />
+            <figcaption>Quality Assessment Results (라이브 URL 없음)</figcaption>
+          </figure>
+        </article>
+
+<article class="case" id="case-antoadmin">
+          <span class="status-pill status-pill--ended case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+            종료
+          </span>
+          <p class="case__eyebrow">05 — Admin · Figma</p>
+          <h2 class="case__title">antoAdmin</h2>
+          <p class="case__lede">
+            Anto Resort 관리자. 구현뿐 아니라 Figma에서 로그인·셸 톤을 다듬는
+            디자인 수정도 함께 했습니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Design (Figma) · Frontend</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Static HTML · CSS</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Brand login · admin shell</dd>
+            </div>
+          </dl>
+          <figure class="case__screen">
+            <img
+              src="images/antoadmin-login.png"
+              alt="antoAdmin 관리자 로그인 첫 화면"
+              width="1440"
+              height="900"
+              loading="lazy"
+            />
+            <figcaption>관리자 로그인 첫 화면 (라이브 URL 없음)</figcaption>
+          </figure>
+        </article>
+
+<article class="case" id="case-crotree">
+          <span class="status-pill status-pill--ended case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+            종료
+          </span>
+          <p class="case__eyebrow">06 — Admin product</p>
+          <h2 class="case__title">crotree</h2>
+          <p class="case__lede">
+            실제 운영 밀도에서 나온 리스트·상세·검색·모달 패턴. Lala Admin의
+            추출 기준이 된 제품 UI입니다. 공개 배포 URL이 없어 로그인 첫 화면으로
+            소개합니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Frontend · UI implementation</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Next.js · CSS Modules · AG Grid</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>List / detail / form consistency</dd>
+            </div>
+          </dl>
+          <figure class="case__screen">
+            <img
+              src="images/crotree-login.png"
+              alt="crotree 관리자 로그인 첫 화면"
+              width="1440"
+              height="900"
+              loading="lazy"
+            />
+            <figcaption>관리자 로그인 첫 화면 (라이브 URL 없음)</figcaption>
+          </figure>
+        </article>
+
+<article class="case" id="case-enterprise">
+          <span class="status-pill status-pill--live case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm-.1 3.2v4.1l3.4 2.05.75-1.25-2.65-1.58V4.7H7.9Z"/></svg>
+            운영 중
+          </span>
+          <p class="case__eyebrow">07 — Full product</p>
+          <h2 class="case__title">전사관리시스템</h2>
+          <p class="case__lede">
+            작은 조직이 프로젝트·회계·회의·지원사업을 한곳에서 다루도록 만든
+            관리 시스템. 설치·사용 가이드까지 포함합니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Product UI · docs</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Web app · Supabase · Vercel</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Ops workflows · onboarding docs</dd>
+            </div>
+          </dl>
+        </article>
+
+<article class="case" id="case-lalaland">
+          <span class="status-pill status-pill--live case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm-.1 3.2v4.1l3.4 2.05.75-1.25-2.65-1.58V4.7H7.9Z"/></svg>
+            운영 중
+          </span>
+          <p class="case__eyebrow">08 — Brand site</p>
+          <h2 class="case__title">lalaland</h2>
+          <p class="case__lede">
+            사진이 브랜드가 되는 미니멀 웹. 시리즈 JSON과 이미지 폴더만으로
+            톤을 유지하며 작품을 확장하는 구조입니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Design · Front-end</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Next.js App Router</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Archive UX · image-led layout</dd>
+            </div>
+          </dl>
+          <figure class="case__screen">
+            <img
+              src="images/lalaland-home.png"
+              alt="lalaland 첫 화면"
+              width="1440"
+              height="900"
+              loading="lazy"
+            />
+            <figcaption>첫 화면 — Photography archive</figcaption>
+          </figure>
+          <div class="case__actions">
+            <a class="btn btn--primary" href="https://lalaland-zeta.vercel.app" target="_blank" rel="noopener">사이트 열기</a>
+          </div>
+        </article>
+
+<article class="case" id="case-padang">
+          <span class="status-pill status-pill--live case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm-.1 3.2v4.1l3.4 2.05.75-1.25-2.65-1.58V4.7H7.9Z"/></svg>
+            운영 중
+          </span>
+          <p class="case__eyebrow">09 — Mobile-first</p>
+          <h2 class="case__title">파당요가</h2>
+          <p class="case__lede">
+            모바일에서 먼저 쓰기 좋게 만든 요가 루틴 웹. 좁은 화면에서도
+            동작·시퀀스·재생 흐름이 끊기지 않도록 반응형으로 설계·구현했습니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Frontend · responsive UI</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Next.js · Tailwind</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Mobile-first · touch flow</dd>
+            </div>
+          </dl>
+          <ul class="case__points">
+            <li>모바일 뷰포트 기준 레이아웃·타이포·터치 타깃</li>
+            <li>루틴 구성 → 재생까지 한손 플로우</li>
+            <li>반응형으로 태블릿·데스크톱까지 확장</li>
+          </ul>
+          <div class="case__actions">
+            <a class="btn btn--primary" href="https://padang-yoga.vercel.app" target="_blank" rel="noopener">사이트 열기</a>
+          </div>
+        </article>
+
+<article class="case" id="case-hyogapila">
+          <span class="status-pill status-pill--live case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm-.1 3.2v4.1l3.4 2.05.75-1.25-2.65-1.58V4.7H7.9Z"/></svg>
+            운영 중
+          </span>
+          <p class="case__eyebrow">10 — Local brand</p>
+          <h2 class="case__title">중문요가원 → 바디올로지 제주</h2>
+          <p class="case__lede">
+            제주에 와서 개인적으로 만든 요가원 웹. 처음에는 Notion 페이지로
+            소개 페이지를 만들었고, 이후 아임웹으로 사이트도 제작했습니다.
+            (현재 상호: 바디올로지 제주)
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Personal · brand web</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Notion → Imweb</dd>
+            </div>
+            <div>
+              <dt>Context</dt>
+              <dd>제주 · 요가원</dd>
+            </div>
+          </dl>
+          <ul class="case__points">
+            <li>1차: Notion으로 빠른 소개·예약 안내 페이지</li>
+            <li>2차: 아임웹으로 브랜드 사이트 제작</li>
+            <li>중문요가원 → 현재 바디올로지 제주</li>
+          </ul>
+          <div class="case__actions">
+            <a class="btn btn--primary" href="https://hyogapila.notion.site/Hyoga-pila-6bbbbb5387a541cd94ac58dc49a12067" target="_blank" rel="noopener">Notion 열기</a>
+            <a class="btn btn--ghost" href="https://hyogapila.imweb.me" target="_blank" rel="noopener">아임웹 열기</a>
+          </div>
+        </article>
+
+<article class="case" id="case-jejubank">
+          <span class="status-pill status-pill--ended case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+            종료
+          </span>
+          <p class="case__eyebrow">11 — Bank publishing</p>
+          <h2 class="case__title">제주은행 · JBANK</h2>
+          <p class="case__lede">
+            ㈜핑거 프리랜서로 JBANK 모바일 뱅킹과 제주은행 홈페이지의
+            퍼블리싱·운영을 담당했습니다. 계약 종료로 현재는 라이브 운영에
+            참여하지 않으며, 참고용으로 공개 홈 첫 화면을 둡니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Web publishing · ops</dd>
+            </div>
+            <div>
+              <dt>Period</dt>
+              <dd>2023.10 – 2025.06</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>JBANK · bank homepage</dd>
+            </div>
+          </dl>
+          <figure class="case__screen">
+            <img
+              src="images/jejubank-home.png"
+              alt="제주은행 홈페이지 첫 화면"
+              width="1440"
+              height="900"
+              loading="lazy"
+            />
+            <figcaption>공개 홈 첫 화면 (운영 당시와 다를 수 있음)</figcaption>
+          </figure>
+          <div class="case__actions">
+            <a class="btn btn--ghost" href="https://www.jejubank.co.kr/" target="_blank" rel="noopener">사이트 보기</a>
+          </div>
+        </article>
+
+<article class="case" id="case-soland">
+          <span class="status-pill status-pill--live case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm-.1 3.2v4.1l3.4 2.05.75-1.25-2.65-1.58V4.7H7.9Z"/></svg>
+            운영 중
+          </span>
+          <p class="case__eyebrow">12 — Early portfolio</p>
+          <h2 class="case__title">Soland</h2>
+          <p class="case__lede">
+            초창기에 만든 개인 포트폴리오. GitHub Pages로 계속 공개되어
+            있습니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Personal site</dd>
+            </div>
+            <div>
+              <dt>Host</dt>
+              <dd>GitHub Pages</dd>
+            </div>
+            <div>
+              <dt>Link</dt>
+              <dd>sorie.github.io/soland</dd>
+            </div>
+          </dl>
+          <div class="case__actions">
+            <a class="btn btn--primary" href="https://sorie.github.io/soland" target="_blank" rel="noopener">사이트 열기</a>
+          </div>
+        </article>
+
+<article class="case" id="case-dial070">
+          <span class="status-pill status-pill--ended case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+            종료
+          </span>
+          <p class="case__eyebrow">13 — First React</p>
+          <h2 class="case__title">DIAL070 PBX</h2>
+          <p class="case__lede">
+            다이얼커뮤니케이션즈에서 진행한 통합 PBX 어드민. React와 Ant Design으로
+            마크업·화면을 만든, 처음으로 React를 본격 적용한 사이트입니다.
+            공개 배포 URL이 없어 로그인 첫 화면으로 소개합니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Front-end · React markup</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>React.js · Ant Design</dd>
+            </div>
+            <div>
+              <dt>Company</dt>
+              <dd>다이얼커뮤니케이션즈</dd>
+            </div>
+          </dl>
+          <ul class="case__points">
+            <li>통합 PBX 어드민 로그인·운영 UI</li>
+            <li>첫 React 프로젝트 (Ant Design 기반 마크업)</li>
+            <li>070 통화·문자 등 통신 웹서비스와 같은 조직 맥락</li>
+          </ul>
+          <figure class="case__screen">
+            <img
+              src="images/dial070-pbx-login.png"
+              alt="DIAL070 PBX 로그인 화면 — 일러스트와 로그인 폼"
+              width="1200"
+              height="675"
+              loading="lazy"
+            />
+            <figcaption>로그인 첫 화면 (라이브 URL 없음)</figcaption>
+          </figure>
+        </article>
+
+<article class="case" id="case-maltalk-note">
+          <span class="status-pill status-pill--ended case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+            종료
+          </span>
+          <p class="case__eyebrow">14 — Video chat</p>
+          <h2 class="case__title">말톡노트 화상채팅</h2>
+          <p class="case__lede">
+            다이얼커뮤니케이션즈 WebRTC 기반 화상채팅 서비스. 홈·FAQ 리뉴얼,
+            gulp 빌드, 스트림 배경 변경 등 프론트엔드 운영·개발을 담당했습니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Front-end · UI 운영</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>HTML · CSS · JS · WebRTC</dd>
+            </div>
+            <div>
+              <dt>Company</dt>
+              <dd>다이얼커뮤니케이션즈</dd>
+            </div>
+          </dl>
+          <div class="case__actions">
+            <a class="btn btn--primary" href="https://vc.dial070.co.kr/" target="_blank" rel="noopener">사이트 열기</a>
+          </div>
+        </article>
+
+<article class="case" id="case-maaltalk">
+          <span class="status-pill status-pill--ended case__status">
+            <svg class="status-pill__icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1.5a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0 1.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2Zm-.7 2.3h1.4v3.55l2.45 1.45-.7 1.18L7.3 9.3V5.2Z"/></svg>
+            종료
+          </span>
+          <p class="case__eyebrow">15 — Company site</p>
+          <h2 class="case__title">다이얼 · Maaltalk 홈</h2>
+          <p class="case__lede">
+            다이얼커뮤니케이션즈 회사 소개 홈페이지를 담당했습니다. 현재 공개
+            중인 사이트는 제작 당시와 달라, 라이브 링크는 연결하지 않습니다.
+          </p>
+          <dl class="case__facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Front-end · company web</dd>
+            </div>
+            <div>
+              <dt>Type</dt>
+              <dd>Corporate site</dd>
+            </div>
+            <div>
+              <dt>Company</dt>
+              <dd>다이얼커뮤니케이션즈</dd>
+            </div>
+          </dl>
+          <p class="case__note">당시 첫 화면 캡처가 있으면 추가할 수 있습니다.</p>
+        </article>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="section__head">
+          <h2 id="about-title">About</h2>
+        </div>
+        <div class="about__grid">
+          <p class="about__lead">
+            프론트엔드 개발자로, 화면의 밀도와 리듬을 가장 잘 다룹니다.
+            관리자 프로그램뿐 아니라 브랜딩이 선명한 웹사이트를 만들고,
+            가게의 정체성과 연결합니다.
+          </p>
+          <ul class="about__skills">
+            <li>Admin / back-office products</li>
+            <li>Brand websites &amp; shop identity</li>
+            <li>HTML / CSS / responsive UI</li>
+            <li>Next.js · design systems · forms &amp; tables</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="section__head">
+          <h2 id="contact-title">Contact</h2>
+          <p>협업 · 가게 웹 · 브랜드 사이트 이야기 환영합니다.</p>
+        </div>
+        <p class="contact__line">
+          <!-- 이메일 주소로 교체하세요 -->
+          <a class="contact__email" href="mailto:enne3939@gmail.com">enne3939@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> 정소리</p>
+      <p class="site-footer__note">Built as a static portfolio · lala-portfolio</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = String(new Date().getFullYear());
+    </script>
+  </body>
+</html>

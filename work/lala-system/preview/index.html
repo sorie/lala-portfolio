@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lala Admin — Component Catalog</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ag-grid-community@35/styles/ag-grid.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ag-grid-community@35/styles/ag-theme-quartz.css" />
+    <link rel="stylesheet" href="../css/index.css" />
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+      <symbol id="icon-search" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></symbol>
+      <symbol id="icon-add" viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></symbol>
+      <symbol id="icon-stat-progress" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></symbol>
+      <symbol id="icon-stat-completed" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></symbol>
+      <symbol id="icon-stat-total" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></symbol>
+    </svg>
+
+    <div class="lala-catalog">
+      <nav class="lala-catalog-nav" aria-label="Component catalog">
+        <div class="lala-catalog-nav__brand">
+          Lala Admin
+          <small>Component Catalog</small>
+        </div>
+
+        <div class="lala-catalog-nav__group">
+          <p class="lala-catalog-nav__label">Foundations</p>
+          <button type="button" class="lala-catalog-nav__item" data-section="tokens">Tokens</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="typography">Typography</button>
+        </div>
+
+        <div class="lala-catalog-nav__group">
+          <p class="lala-catalog-nav__label">Actions</p>
+          <button type="button" class="lala-catalog-nav__item" data-section="button">Button</button>
+        </div>
+
+        <div class="lala-catalog-nav__group">
+          <p class="lala-catalog-nav__label">Forms</p>
+          <button type="button" class="lala-catalog-nav__item" data-section="form-grid">FormGrid</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="stacked-form">StackedForm</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="input">Input</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="control-text">ControlText</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="search-field">SearchField</button>
+        </div>
+
+        <div class="lala-catalog-nav__group">
+          <p class="lala-catalog-nav__label">Data Display</p>
+          <button type="button" class="lala-catalog-nav__item" data-section="badge">Badge</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="data-table">DataTable</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="simple-table">SimpleTable</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="stat-card">StatCard</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="list-toolbar">ListToolbar</button>
+        </div>
+
+        <div class="lala-catalog-nav__group">
+          <p class="lala-catalog-nav__label">Charts</p>
+          <button type="button" class="lala-catalog-nav__item" data-section="bar-chart">BarChart</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="stacked-bar-chart">StackedBarChart</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="line-chart">LineChart</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="pie-chart">PieChart</button>
+        </div>
+
+        <div class="lala-catalog-nav__group">
+          <p class="lala-catalog-nav__label">Navigation</p>
+          <button type="button" class="lala-catalog-nav__item" data-section="tabs-line">LineTabs</button>
+          <button type="button" class="lala-catalog-nav__item" data-section="tabs-segment">SegmentedTabs</button>
+        </div>
+
+        <div class="lala-catalog-nav__group">
+          <p class="lala-catalog-nav__label">Feedback</p>
+          <button type="button" class="lala-catalog-nav__item" data-section="modal">Modal</button>
+        </div>
+      </nav>
+
+      <main class="lala-catalog-main">
+
+        <!-- Tokens -->
+        <section class="lala-catalog-section" data-section="tokens">
+          <h1 class="lala-catalog-section__title">Tokens</h1>
+          <p class="lala-catalog-section__desc">Semantic CSS variables. Source admin UI uses fixed hex in modules — tokens unify them for new work.</p>
+          <div class="lala-catalog-preview">
+            <p class="lala-catalog-preview__label">Color</p>
+            <div class="lala-swatches">
+              <div class="lala-swatch"><div class="lala-swatch__box" style="background:var(--lala-color-bg)"></div>bg</div>
+              <div class="lala-swatch"><div class="lala-swatch__box" style="background:var(--lala-color-text)"></div>text</div>
+              <div class="lala-swatch"><div class="lala-swatch__box" style="background:var(--lala-color-muted)"></div>muted</div>
+              <div class="lala-swatch"><div class="lala-swatch__box" style="background:var(--lala-color-accent)"></div>accent</div>
+              <div class="lala-swatch"><div class="lala-swatch__box" style="background:var(--lala-color-action)"></div>action</div>
+              <div class="lala-swatch"><div class="lala-swatch__box lala-swatch__box--border"></div>border</div>
+              <div class="lala-swatch"><div class="lala-swatch__box" style="background:var(--color-danger)"></div>danger</div>
+            </div>
+            <p class="lala-catalog-preview__label" style="margin-top:24px">Chart colors</p>
+            <div class="lala-swatches">
+              <div class="lala-swatch"><div class="lala-swatch__box" style="background:var(--lala-chart-1)"></div>chart-1</div>
+              <div class="lala-swatch"><div class="lala-swatch__box" style="background:var(--lala-chart-2)"></div>chart-2</div>
+              <div class="lala-swatch"><div class="lala-swatch__box" style="background:var(--lala-chart-4)"></div>chart-4</div>
+            </div>
+          </div>
+          <p class="lala-catalog-spec">File: <code>admin/tokens/semantic.css</code></p>
+        </section>
+
+        <!-- Typography -->
+        <section class="lala-catalog-section" data-section="typography">
+          <h1 class="lala-catalog-section__title">Typography</h1>
+          <p class="lala-catalog-section__desc">Page title 40px/700, section 24px/700, body 14px. Duplicated across list/detail screens in source — centralized here.</p>
+          <div class="lala-catalog-preview">
+            <p class="lala-type-sample--page">Page Title</p>
+            <p class="lala-type-sample--section">Section Title</p>
+            <p class="lala-type-sample--body">Subtitle / body — 14px, #4b5375</p>
+          </div>
+          <p class="lala-catalog-spec">Classes: <code>.lala-page-title</code>, <code>.lala-section-title</code>, <code>.lala-subtitle</code></p>
+        </section>
+
+        <!-- Button -->
+        <section class="lala-catalog-section" data-section="button">
+          <h1 class="lala-catalog-section__title">Button</h1>
+          <p class="lala-catalog-section__desc">Three primary intents in source: Save (#062a3a), Accent/Add (#1a6aff), Modal (#081225). Secondary + destructive shared.</p>
+          <div class="lala-catalog-preview">
+            <p class="lala-catalog-preview__label">Variants</p>
+            <div class="lala-catalog-row">
+              <button type="button" class="lala-btn lala-btn--save">Save</button>
+              <button type="button" class="lala-btn lala-btn--accent"><svg class="lala-icon" style="width:16px;height:16px"><use href="#icon-add"/></svg> Add</button>
+              <button type="button" class="lala-btn lala-btn--modal-primary">Confirm</button>
+              <button type="button" class="lala-btn lala-btn--secondary">Cancel</button>
+              <button type="button" class="lala-btn lala-btn--danger">Delete</button>
+            </div>
+          </div>
+          <div class="lala-catalog-preview">
+            <p class="lala-catalog-preview__label">Sizes</p>
+            <div class="lala-catalog-row">
+              <button type="button" class="lala-btn lala-btn--upload">Upload</button>
+              <button type="button" class="lala-btn lala-btn--xs">Sign</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- FormGrid -->
+        <section class="lala-catalog-section" data-section="form-grid">
+          <h1 class="lala-catalog-section__title">FormGrid</h1>
+          <p class="lala-catalog-section__desc">Canonical pattern: label column + control column rows. Add/edit share the same UI.</p>
+          <div class="lala-catalog-preview">
+            <div class="lala-form-shell">
+              <div class="lala-form-card">
+                <div class="lala-form-row">
+                  <div class="lala-form-label">Name <span class="lala-required">*</span></div>
+                  <div class="lala-form-control"><input class="lala-input" placeholder="Enter name" /></div>
+                </div>
+                <div class="lala-form-row">
+                  <div class="lala-form-label">Category</div>
+                  <div class="lala-form-control">
+                    <div class="lala-select-wrap"><select><option>Option A</option><option>Option B</option></select></div>
+                  </div>
+                </div>
+                <div class="lala-form-row lala-form-row--multiline">
+                  <div class="lala-form-label">Notes</div>
+                  <div class="lala-form-control">
+                    <div class="lala-textarea-wrap">
+                      <textarea class="lala-textarea" placeholder="Notes"></textarea>
+                      <p class="lala-textarea-counter">0 / 500</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="lala-form-footer">
+                <button type="button" class="lala-btn lala-btn--danger">Delete</button>
+                <div class="lala-form-footer__actions">
+                  <button type="button" class="lala-btn lala-btn--secondary">Cancel</button>
+                  <button type="button" class="lala-btn lala-btn--save">Save</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- StackedForm -->
+        <section class="lala-catalog-section" data-section="stacked-form">
+          <h1 class="lala-catalog-section__title">StackedForm</h1>
+          <p class="lala-catalog-section__desc">My Account pattern — vertical label above input, 48px comfortable density, 16px card radius.</p>
+          <div class="lala-catalog-preview">
+            <div class="lala-stacked-form">
+              <div class="lala-stacked-card">
+                <div class="lala-stacked-fields">
+                  <div>
+                    <label class="lala-field-label">Email</label>
+                    <input class="lala-input lala-input--comfortable" type="email" value="user@example.com" />
+                  </div>
+                  <div>
+                    <label class="lala-field-label">Phone</label>
+                    <input class="lala-input lala-input--comfortable" type="tel" placeholder="010-0000-0000" />
+                    <p class="lala-field-hint">Optional helper text</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Input -->
+        <section class="lala-catalog-section" data-section="input">
+          <h1 class="lala-catalog-section__title">Input</h1>
+          <p class="lala-catalog-section__desc">Compact 40px/6px (FormGrid) vs comfortable 48px/8px (StackedForm, SearchField).</p>
+          <div class="lala-catalog-preview">
+            <p class="lala-catalog-preview__label">Compact — .lala-input</p>
+            <input class="lala-input" placeholder="Italic placeholder #aeb4c9" style="max-width:360px" />
+          </div>
+          <div class="lala-catalog-preview">
+            <p class="lala-catalog-preview__label">Comfortable — .lala-input--comfortable</p>
+            <input class="lala-input lala-input--comfortable" placeholder="Search-scale input" style="max-width:360px" />
+          </div>
+          <div class="lala-catalog-preview">
+            <p class="lala-catalog-preview__label">Disabled / Readonly</p>
+            <input class="lala-input" value="Readonly value" readonly style="max-width:360px" />
+          </div>
+        </section>
+
+        <!-- ControlText -->
+        <section class="lala-catalog-section" data-section="control-text">
+          <h1 class="lala-catalog-section__title">ControlText</h1>
+          <p class="lala-catalog-section__desc">DB/API read-only values — no input box mimic. Plain text in control cell.</p>
+          <div class="lala-catalog-preview">
+            <div class="lala-form-card">
+              <div class="lala-form-row">
+                <div class="lala-form-label">Record ID</div>
+                <div class="lala-form-control"><p class="lala-control-text">REC-2026-0042</p></div>
+              </div>
+              <div class="lala-form-row">
+                <div class="lala-form-label">External Ref</div>
+                <div class="lala-form-control"><p class="lala-control-text">Empty</p></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SearchField -->
+        <section class="lala-catalog-section" data-section="search-field">
+          <h1 class="lala-catalog-section__title">SearchField</h1>
+          <p class="lala-catalog-section__desc">320×48, 8px radius. Duplicated in 7 list pages in source — candidate for promotion to shared CSS.</p>
+          <div class="lala-catalog-preview">
+            <div class="lala-search">
+              <svg class="lala-icon"><use href="#icon-search"/></svg>
+              <input type="search" placeholder="Search..." />
+            </div>
+          </div>
+        </section>
+
+        <!-- Badge -->
+        <section class="lala-catalog-section" data-section="badge">
+          <h1 class="lala-catalog-section__title">Badge</h1>
+          <p class="lala-catalog-section__desc">Timestamp, signed status, meta pill, card status dot variants.</p>
+          <div class="lala-catalog-preview">
+            <div class="lala-catalog-row">
+              <span class="lala-badge">Pending</span>
+              <span class="lala-badge lala-badge--signed">Signed</span>
+              <span class="lala-badge--meta">ID-001</span>
+            </div>
+          </div>
+          <div class="lala-catalog-preview">
+            <div class="lala-catalog-row">
+              <span class="lala-status-pill"><span class="lala-status-pill__dot lala-status-pill__dot--active"></span>In Progress</span>
+              <span class="lala-status-pill"><span class="lala-status-pill__dot lala-status-pill__dot--done"></span>Completed</span>
+              <span class="lala-status-pill"><span class="lala-status-pill__dot lala-status-pill__dot--pending"></span>Pending</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- DataTable -->
+        <section class="lala-catalog-section" data-section="data-table">
+          <h1 class="lala-catalog-section__title">DataTable</h1>
+          <p class="lala-catalog-section__desc">AG Grid Quartz + <code>.lala-data-table</code> + <code>.lala-ag-grid</code>. Total · search · paginated grid.</p>
+          <div class="lala-catalog-preview" style="padding:24px">
+            <div class="lala-table-panel">
+              <div class="lala-table-panel__top">
+                <p class="lala-table-panel__total">
+                  <span>Total</span>
+                  <strong id="data-table-total">0</strong>
+                </p>
+                <div class="lala-table-panel__search">
+                  <label class="lala-table-panel__search-field">
+                    <input type="text" id="data-table-search" placeholder="Search name" autocomplete="off" />
+                    <svg class="lala-table-panel__search-icon" aria-hidden="true"><use href="#icon-search" /></svg>
+                  </label>
+                </div>
+              </div>
+              <div class="lala-table-panel__grid lala-data-table lala-ag-grid ag-theme-quartz" id="data-table-grid"></div>
+            </div>
+          </div>
+          <p class="lala-catalog-spec">CSS: <code>data-table.css</code>, <code>ag-grid.css</code>, <code>table-panel.css</code></p>
+        </section>
+
+        <!-- SimpleTable -->
+        <section class="lala-catalog-section" data-section="simple-table">
+          <h1 class="lala-catalog-section__title">SimpleTable</h1>
+          <p class="lala-catalog-section__desc">Dashboard HTML table — 16px radius, 12px cells, header #f9fafe.</p>
+          <div class="lala-catalog-preview">
+            <table class="lala-simple-table">
+              <thead>
+                <tr><th>Item Name</th><th>Owner</th><th>Progress</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Website Redesign</td><td>Acme Corp</td><td>50%</td></tr>
+                <tr><td>Mobile App Refresh</td><td>Northwind LLC</td><td>32%</td></tr>
+                <tr><td>Analytics Dashboard</td><td>Acme Corp</td><td>54%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- StatCard -->
+        <section class="lala-catalog-section" data-section="stat-card">
+          <h1 class="lala-catalog-section__title">StatCard</h1>
+          <p class="lala-catalog-section__desc">Dashboard stat grid — icon badge + label + 48px value.</p>
+          <div class="lala-catalog-preview">
+            <div class="lala-stat-grid">
+              <div class="lala-stat-item">
+                <span class="lala-stat-item__label">
+                  <span class="lala-stat-item__icon lala-stat-item__icon--progress">
+                    <svg class="lala-icon lala-icon--stat" aria-hidden="true"><use href="#icon-stat-progress"/></svg>
+                  </span>
+                  In Progress
+                </span>
+                <strong class="lala-stat-item__value">3</strong>
+              </div>
+              <div class="lala-stat-item">
+                <span class="lala-stat-item__label">
+                  <span class="lala-stat-item__icon lala-stat-item__icon--completed">
+                    <svg class="lala-icon lala-icon--stat" aria-hidden="true"><use href="#icon-stat-completed"/></svg>
+                  </span>
+                  Completed
+                </span>
+                <strong class="lala-stat-item__value">5</strong>
+              </div>
+              <div class="lala-stat-item">
+                <span class="lala-stat-item__label">
+                  <span class="lala-stat-item__icon lala-stat-item__icon--total">
+                    <svg class="lala-icon lala-icon--stat" aria-hidden="true"><use href="#icon-stat-total"/></svg>
+                  </span>
+                  Total
+                </span>
+                <strong class="lala-stat-item__value">8</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ListToolbar -->
+        <section class="lala-catalog-section" data-section="list-toolbar">
+          <h1 class="lala-catalog-section__title">ListToolbar</h1>
+          <p class="lala-catalog-section__desc">List page top bar: accent count + SearchField + optional filters/add.</p>
+          <div class="lala-catalog-preview">
+            <div class="lala-list-toolbar">
+              <p class="lala-count">Total <strong>128</strong></p>
+              <div class="lala-catalog-row">
+                <div class="lala-search">
+                  <svg class="lala-icon"><use href="#icon-search"/></svg>
+                  <input type="search" placeholder="Search..." />
+                </div>
+                <button type="button" class="lala-btn lala-btn--accent">Add</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- LineTabs -->
+        <section class="lala-catalog-section" data-section="tabs-line">
+          <h1 class="lala-catalog-section__title">LineTabs</h1>
+          <p class="lala-catalog-section__desc">Underline tabs for detail pages. Active: 2px bottom border #1a1e2d, weight 600.</p>
+          <div class="lala-catalog-preview">
+            <div data-tabs-line>
+              <div class="lala-tabs-line">
+                <button type="button" class="lala-tabs-line__tab is-active">Overview</button>
+                <button type="button" class="lala-tabs-line__tab">Documents</button>
+                <button type="button" class="lala-tabs-line__tab">Team</button>
+              </div>
+              <p class="lala-tabs-panel">Overview panel content</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- SegmentedTabs -->
+        <section class="lala-catalog-section" data-section="tabs-segment">
+          <h1 class="lala-catalog-section__title">SegmentedTabs</h1>
+          <p class="lala-catalog-section__desc">Pill segment control for list filters. Track #eff0f6, active white + accent text.</p>
+          <div class="lala-catalog-preview">
+            <div class="lala-tabs-segment" data-tabs-segment>
+              <button type="button" class="lala-tabs-segment__btn is-active">All</button>
+              <button type="button" class="lala-tabs-segment__btn">Active</button>
+              <button type="button" class="lala-tabs-segment__btn">Archived</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- BarChart -->
+        <section class="lala-catalog-section" data-section="bar-chart">
+          <h1 class="lala-catalog-section__title">BarChart</h1>
+          <p class="lala-catalog-section__desc">Grouped bar — barSize 10, radius 2px, grid #E7EBF4 dashed, series #2B3695 / #57A4E8 / #232323.</p>
+          <div class="lala-catalog-preview">
+            <ul class="lala-chart-legend" id="bar-chart-legend">
+              <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-chart-1)"></span><span class="lala-chart-legend__text">Series A</span></span></li>
+              <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-chart-2)"></span><span class="lala-chart-legend__text">Series B</span></span></li>
+              <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-chart-3)"></span><span class="lala-chart-legend__text">Series C</span></span></li>
+            </ul>
+            <div class="lala-chart-card" style="padding:24px 32px">
+              <div class="lala-chart-canvas"><canvas id="chart-bar"></canvas></div>
+            </div>
+            <div class="lala-chart-tooltip lala-chart-tooltip--stage" style="margin-top:16px;display:inline-block">
+              <p class="lala-chart-tooltip__row"><span class="lala-chart-tooltip__label"><span class="lala-chart-legend__dot" style="background:var(--lala-chart-1)"></span>Series A</span><span>5.5</span></p>
+              <p class="lala-chart-tooltip__row"><span class="lala-chart-tooltip__label"><span class="lala-chart-legend__dot" style="background:var(--lala-chart-2)"></span>Series B</span><span>4.2</span></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- StackedBarChart -->
+        <section class="lala-catalog-section" data-section="stacked-bar-chart">
+          <h1 class="lala-catalog-section__title">StackedBarChart</h1>
+          <p class="lala-catalog-section__desc">Stacked bar — bottom radius 6px on first segment, top on last.</p>
+          <div class="lala-catalog-preview">
+            <ul class="lala-chart-legend">
+              <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-chart-1)"></span><span class="lala-chart-legend__text">Segment A</span></span></li>
+              <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-chart-2)"></span><span class="lala-chart-legend__text">Segment B</span></span></li>
+              <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-chart-4)"></span><span class="lala-chart-legend__text">Segment C</span></span></li>
+            </ul>
+            <div class="lala-chart-card" style="padding:24px 32px">
+              <div class="lala-chart-canvas lala-chart-canvas--tall"><canvas id="chart-stacked"></canvas></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- LineChart -->
+        <section class="lala-catalog-section" data-section="line-chart">
+          <h1 class="lala-catalog-section__title">LineChart</h1>
+          <p class="lala-catalog-section__desc">Multi-series line — stroke 2px, no dots, activeDot r4. Legend uses line markers.</p>
+          <div class="lala-catalog-preview">
+            <ul class="lala-chart-legend">
+              <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__line" style="background:var(--lala-chart-1)"></span><span class="lala-chart-legend__text">Series A</span></span></li>
+              <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__line" style="background:var(--lala-chart-2)"></span><span class="lala-chart-legend__text">Series B</span></span></li>
+              <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__line" style="background:var(--lala-chart-4)"></span><span class="lala-chart-legend__text">Series C</span></span></li>
+              <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__line" style="background:var(--lala-chart-5)"></span><span class="lala-chart-legend__text">Series D</span></span></li>
+            </ul>
+            <div class="lala-chart-card" style="padding:24px 32px">
+              <div class="lala-chart-canvas lala-chart-canvas--tall"><canvas id="chart-line"></canvas></div>
+            </div>
+            <div class="lala-chart-tooltip lala-chart-tooltip--line" style="margin-top:16px;display:inline-block">
+              <p class="lala-chart-tooltip__date">03 June 2025</p>
+              <div class="lala-chart-tooltip__grid">
+                <p class="lala-chart-tooltip__row"><span class="lala-chart-tooltip__label"><span class="lala-chart-tooltip__line-mark" style="background:var(--lala-chart-1)"></span>Series A</span><span>11h</span></p>
+                <p class="lala-chart-tooltip__row"><span class="lala-chart-tooltip__label"><span class="lala-chart-tooltip__line-mark" style="background:var(--lala-chart-2)"></span>Series B</span><span>9h</span></p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PieChart -->
+        <section class="lala-catalog-section" data-section="pie-chart">
+          <h1 class="lala-catalog-section__title">PieChart</h1>
+          <p class="lala-catalog-section__desc">Donut pie — innerRadius 58 / outerRadius 88, paddingAngle 1, white stroke 2px. Three-up dashboard card row.</p>
+          <div class="lala-catalog-preview">
+            <div class="lala-donut-row">
+              <article class="lala-donut-card">
+                <h4 class="lala-donut-card__title">Status Breakdown</h4>
+                <div class="lala-donut-inner">
+                  <ul class="lala-pie-legend lala-chart-legend" style="margin-bottom:0">
+                    <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-pie-result-1)"></span><span class="lala-chart-legend__text">Active</span></span></li>
+                    <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-pie-result-2)"></span><span class="lala-chart-legend__text">Pending</span></span></li>
+                    <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-pie-result-3)"></span><span class="lala-chart-legend__text">Closed</span></span></li>
+                  </ul>
+                  <div class="lala-donut-chart-wrap"><canvas id="chart-pie-result"></canvas></div>
+                </div>
+              </article>
+              <article class="lala-donut-card">
+                <h4 class="lala-donut-card__title">Task Progress</h4>
+                <div class="lala-donut-inner">
+                  <ul class="lala-pie-legend lala-chart-legend" style="margin-bottom:0">
+                    <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-pie-progress-1)"></span><span class="lala-chart-legend__text">Completed</span></span></li>
+                    <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-pie-progress-2)"></span><span class="lala-chart-legend__text">In progress</span></span></li>
+                  </ul>
+                  <div class="lala-donut-chart-wrap"><canvas id="chart-pie-progress"></canvas></div>
+                </div>
+              </article>
+              <article class="lala-donut-card">
+                <h4 class="lala-donut-card__title">Resource Usage</h4>
+                <div class="lala-donut-inner">
+                  <ul class="lala-pie-legend lala-chart-legend" style="margin-bottom:0">
+                    <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-pie-article-1)"></span><span class="lala-chart-legend__text">Used</span></span></li>
+                    <li><span class="lala-chart-legend__btn"><span class="lala-chart-legend__dot" style="background:var(--lala-pie-article-2)"></span><span class="lala-chart-legend__text">Remaining</span></span></li>
+                  </ul>
+                  <div class="lala-donut-chart-wrap"><canvas id="chart-pie-article"></canvas></div>
+                </div>
+              </article>
+            </div>
+            <div class="lala-chart-tooltip" style="margin-top:16px;display:inline-block">
+              <p class="lala-chart-tooltip__row"><span class="lala-chart-tooltip__label"><span class="lala-chart-legend__dot" style="background:var(--lala-pie-result-1)"></span>Active</span><span>3</span></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Modal -->
+        <section class="lala-catalog-section" data-section="modal">
+          <h1 class="lala-catalog-section__title">Modal</h1>
+          <p class="lala-catalog-section__desc">Dialog (center) and bottom sheet patterns from document/sign flows.</p>
+          <div class="lala-catalog-preview">
+            <p class="lala-catalog-preview__label">Dialog</p>
+            <div class="lala-modal-demo">
+              <div class="lala-modal-overlay"></div>
+              <div class="lala-modal-dialog">
+                <h3 class="lala-modal-dialog__title">Confirm action</h3>
+                <p class="lala-modal-dialog__body">Dialog with secondary + modal-primary buttons.</p>
+                <div class="lala-modal-dialog__actions">
+                  <button type="button" class="lala-btn lala-btn--secondary">Cancel</button>
+                  <button type="button" class="lala-btn lala-btn--modal-primary">Confirm</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="lala-catalog-preview">
+            <p class="lala-catalog-preview__label">Bottom sheet</p>
+            <div class="lala-modal-demo">
+              <div class="lala-modal-overlay"></div>
+              <div class="lala-modal-sheet">
+                <div>
+                  <p class="lala-modal-sheet__title">Continue?</p>
+                  <p class="lala-modal-sheet__desc">Fixed 131px bar, primary #081225</p>
+                </div>
+                <div class="lala-modal-sheet__actions">
+                  <button type="button" class="lala-btn lala-btn--secondary">Cancel</button>
+                  <button type="button" class="lala-btn lala-btn--modal-primary">Continue</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/ag-grid-community@35/dist/ag-grid-community.min.js"></script>
+    <script src="./preview.js"></script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+/**
+ * Tabs — line (underline) & segmented
+ */
+
+.lala-tabs-line {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 1px solid var(--lala-color-border);
+  overflow-x: auto;
+}
+
+.lala-tabs-line__tab {
+  flex-shrink: 0;
+  position: relative;
+  border: 0;
+  padding: var(--lala-space-md) var(--lala-space-lg) 14px;
+  background: transparent;
+  color: var(--lala-color-text-muted);
+  font-family: inherit;
+  font-size: var(--lala-font-size-base);
+  font-weight: var(--lala-font-weight-normal);
+  line-height: var(--lala-line-height-base);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.lala-tabs-line__tab:hover {
+  color: var(--lala-color-text);
+}
+
+.lala-tabs-line__tab.is-active {
+  color: var(--lala-color-text);
+  font-weight: var(--lala-font-weight-semibold);
+}
+
+.lala-tabs-line__tab.is-active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--lala-color-text);
+}
+
+.lala-tabs-segment {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--lala-space-xs);
+  padding: var(--lala-space-xs);
+  border-radius: var(--lala-radius-md);
+  background: var(--lala-color-bg-segment-track);
+}
+
+.lala-tabs-segment__btn {
+  border: 0;
+  border-radius: var(--lala-radius-sm);
+  height: var(--lala-control-height);
+  padding: 0 var(--lala-space-lg);
+  background: transparent;
+  color: var(--lala-color-text-muted);
+  font-family: inherit;
+  font-size: var(--lala-font-size-base);
+  font-weight: var(--lala-font-weight-normal);
+  line-height: var(--lala-line-height-base);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.lala-tabs-segment__btn.is-active {
+  background: var(--lala-color-bg-surface);
+  color: var(--lala-color-accent);
+  font-weight: var(--lala-font-weight-semibold);
+  box-shadow: var(--lala-shadow-segment);
+}
+
+.lala-tabs-panel {
+  padding-top: var(--lala-space-sm);
+  font-size: var(--lala-font-size-base);
+  color: var(--lala-color-text-secondary);
+}

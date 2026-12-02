@@ -1,0 +1,138 @@
+/**
+ * Lala Admin — design tokens
+ */
+:root {
+  /* Text */
+  --lala-color-text: #1a1e2d;
+  --lala-color-text-title: #062a3a;
+  --lala-color-text-heading: #1a1e2d;
+  --lala-color-text-secondary: #4b5375;
+  --lala-color-text-muted: #7d829b;
+  --lala-color-text-placeholder: #aeb4c9;
+  --lala-color-text-disabled: #4b5375;
+  --lala-color-text-inverse: #ffffff;
+  --lala-color-on-accent: #ffffff;
+
+  /* Core palette */
+  --lala-color-bg: #f5f5f0;
+  --lala-color-muted: #cad979;
+  --lala-color-accent: #0080ec;
+  --lala-color-action: #5ec284;
+  --lala-color-border: rgba(0, 0, 0, 0.15);
+
+  /* Surface (derived) */
+  --lala-color-bg-alt: #fafaf6;
+  --lala-color-bg-sidebar: #ffffff;
+  --lala-color-bg-surface: #ffffff;
+  --lala-color-bg-label: #f5f5f0;
+  --lala-color-bg-input: #ffffff;
+  --lala-color-bg-input-disabled: #f5f5f0;
+  --lala-color-bg-segment-track: #f5f5f0;
+  --lala-color-bg-badge: #f5f5f0;
+  --lala-color-bg-pill: #f5f5f0;
+
+  /* Border (derived) */
+  --lala-color-border-strong: rgba(0, 0, 0, 0.25);
+  --lala-color-border-control: rgba(0, 0, 0, 0.15);
+
+  /* Action (derived) */
+  --color-accent: #0080ec;
+  --color-danger: #f75e54;
+  --color-danger-bg: #fff0ef;
+  --lala-color-action-modal: #1a1a1a;
+
+  /* Status */
+  --lala-color-success: #5ec284;
+  --lala-color-danger: var(--color-danger);
+  --lala-color-danger-bg: var(--color-danger-bg);
+  --lala-color-error: var(--color-danger);
+  --lala-color-error-bg: var(--color-danger-bg);
+  --lala-color-badge-muted: var(--lala-color-text-muted);
+  --lala-color-badge-signed-bg: rgba(0, 128, 236, 0.12);
+  --lala-color-badge-signed-text: #0080ec;
+
+  /* Layout */
+  --lala-sidebar-width: 260px;
+  --lala-content-max: 960px;
+  --lala-stacked-max: 1114px;
+
+  /* Spacing */
+  --lala-space-xs: 4px;
+  --lala-space-sm: 8px;
+  --lala-space-md: 12px;
+  --lala-space-lg: 16px;
+  --lala-space-xl: 20px;
+  --lala-space-2xl: 24px;
+  --lala-space-3xl: 32px;
+  --lala-space-4xl: 48px;
+  --lala-screen-gap: 48px;
+
+  /* Radius */
+  --lala-radius-xs: 6px;
+  --lala-radius-sm: 8px;
+  --lala-radius-md: 12px;
+  --lala-radius-lg: 16px;
+  --lala-radius-pill: 999px;
+
+  /* Typography */
+  --lala-font-family: "Pretendard", Arial, Helvetica, sans-serif;
+  --lala-font-size-xs: 12px;
+  --lala-font-size-sm: 13px;
+  --lala-font-size-base: 14px;
+  --lala-font-size-md: 16px;
+  --lala-font-size-lg: 18px;
+  --lala-font-size-xl: 20px;
+  --lala-font-size-2xl: 24px;
+  --lala-font-size-page: 40px;
+  --lala-font-weight-normal: 400;
+  --lala-font-weight-medium: 500;
+  --lala-font-weight-semibold: 600;
+  --lala-font-weight-bold: 700;
+  --lala-line-height-tight: 1.3;
+  --lala-line-height-base: 1.5;
+  --lala-letter-spacing-title: -0.5px;
+
+  /* Control */
+  --lala-control-height: 40px;
+  --lala-control-height-lg: 48px;
+  --lala-control-height-sm: 32px;
+  --lala-form-row-min-height: 64px;
+  --lala-label-col-width: min(220px, 42%);
+
+  /* Focus */
+  --lala-focus-ring-color: rgba(0, 128, 236, 0.35);
+
+  /* Shadow */
+  --lala-shadow-sm: 0 2px 6px rgba(26, 26, 26, 0.06);
+  --lala-shadow-segment: 0 6px 7.5px rgba(26, 26, 26, 0.08);
+  --lala-shadow-modal: 0 -8px 24px rgba(26, 26, 26, 0.1);
+  --lala-overlay: rgba(26, 26, 26, 0.72);
+
+  /* Table (derived) */
+  --lala-table-header-bg: #f5f5f0;
+  --lala-table-header-text: var(--lala-color-text-muted);
+  --lala-table-body-text: var(--lala-color-text);
+  --lala-table-border: rgba(0, 0, 0, 0.15);
+  --lala-table-radius: 12px;
+
+  /* Charts */
+  --lala-chart-1: #0080ec;
+  --lala-chart-2: #5ec284;
+  --lala-chart-3: var(--lala-color-muted);
+  --lala-chart-4: #96cf7b;
+  --lala-chart-5: #0080ec;
+  --lala-chart-grid: rgba(0, 0, 0, 0.15);
+  --lala-chart-axis: #1a1a1a;
+  --lala-chart-cursor: rgba(0, 128, 236, 0.08);
+
+  /* Pie / Donut (derived from chart palette) */
+  --lala-pie-result-1: #0080ec;
+  --lala-pie-result-2: #5ec284;
+  --lala-pie-result-3: #96cf7b;
+  --lala-pie-progress-1: #0080ec;
+  --lala-pie-progress-2: var(--lala-color-muted);
+  --lala-pie-article-1: #5ec284;
+  --lala-pie-article-2: #96cf7b;
+
+  --lala-transition-fast: 0.15s ease;
+}

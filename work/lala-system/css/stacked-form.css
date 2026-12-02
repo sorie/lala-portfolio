@@ -1,0 +1,56 @@
+/**
+ * Stacked form — My Account card pattern
+ */
+
+.lala-stacked-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lala-space-2xl);
+  width: 100%;
+  max-width: 1034px;
+}
+
+.lala-stacked-card {
+  width: 100%;
+  background: var(--lala-color-bg-surface);
+  border: 1px solid var(--lala-color-border);
+  border-radius: var(--lala-radius-lg);
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--lala-space-2xl) var(--lala-space-4xl);
+}
+
+.lala-stacked-fields {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--lala-space-2xl);
+}
+
+.lala-field-label {
+  display: block;
+  margin-bottom: var(--lala-space-sm);
+  font-size: var(--lala-font-size-base);
+  font-weight: var(--lala-font-weight-semibold);
+  color: var(--lala-color-text);
+}
+
+.lala-input--comfortable {
+  height: var(--lala-control-height-lg);
+  border-radius: var(--lala-radius-sm);
+  font-size: var(--lala-font-size-md);
+}
+
+.lala-field-hint {
+  margin: var(--lala-space-sm) 0 0;
+  font-size: var(--lala-font-size-xs);
+  color: var(--lala-color-text-muted);
+}
+
+.lala-field-error {
+  margin: var(--lala-space-sm) 0 0;
+  font-size: var(--lala-font-size-xs);
+  color: #dc2626;
+}

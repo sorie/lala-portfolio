@@ -1,0 +1,424 @@
+/**
+ * Lala Admin — AG Grid Quartz theme layer
+ *
+ * Markup: class="lala-data-table lala-ag-grid ag-theme-quartz"
+ */
+
+.lala-ag-grid.ag-theme-quartz {
+  --ag-data-color: #1A1E2D;
+}
+
+/* 고정열: 테마가 .ag-pinned-left-header에만 풀높이 border-right — 일반 열은 리사이즈 눈금만 사용 */
+.lala-ag-grid.ag-theme-quartz .ag-pinned-left-header {
+  border-right: none !important;
+}
+
+/* 오른쪽 고정: 테마가 .ag-pinned-right-header + .ag-cell-first-right-pinned에 border-left — 겹치면 이중 세로선 */
+.lala-ag-grid.ag-theme-quartz .ag-pinned-right-header {
+  border-left: none !important;
+}
+
+/* 본문: 고정/스크롤 사이 세로선 없음 — 열 구분은 헤더 리사이즈 눈금만 */
+.lala-ag-grid.ag-theme-quartz
+  .ag-cell.ag-cell-last-left-pinned:not(.ag-cell-range-right):not(.ag-cell-range-single-cell) {
+  border-right: none !important;
+}
+
+.lala-ag-grid.ag-theme-quartz
+  .ag-cell.ag-cell-first-right-pinned:not(.ag-cell-range-left):not(.ag-cell-range-single-cell) {
+  border-left: none !important;
+}
+
+/* wrap 헤더 행(ag-header-span-height)에서 리사이즈 눈금이 풀높이로 바뀌는 테마 동작 되돌림 */
+.lala-ag-grid.ag-theme-quartz .ag-header-cell.ag-header-span-height .ag-header-cell-resize::after {
+  height: var(--ag-header-column-resize-handle-height) !important;
+  top: calc(50% - var(--ag-header-column-resize-handle-height) * 0.5) !important;
+}
+
+/* 본문 셀 패딩·타이포 — 한 줄 셀만 flex(세로 가운데). */
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell {
+  box-sizing: border-box;
+  padding: 11px 16px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell:not(.ag-cell-wrap-text) {
+  display: flex;
+  align-items: center;
+}
+
+/*
+ * wrapText 셀은 테마 기본(display: inline-block 등)을 유지한다.
+ * 전 셀에 flex를 씌우면 autoHeight 행 높이 계산이 어긋나 ag-cell-auto-height 없이
+ * 두 줄만 그려지고 .ag-cell-value의 overflow:hidden + height:100%에 아래줄이 잘림.
+ */
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell.ag-cell-wrap-text {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell.ag-cell-wrap-text .ag-cell-wrapper {
+  align-items: flex-start;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell.ag-cell-wrap-text .ag-cell-value {
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell.ag-cell-wrap-text:not(.ag-cell-auto-height) .ag-cell-wrapper,
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell.ag-cell-wrap-text:not(.ag-cell-auto-height) .ag-cell-value {
+  height: auto !important;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell.cell-description:not(.ag-cell-wrap-text),
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell.cell-project-name,
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell.cell-experiment-details {
+  align-items: flex-start;
+}
+
+/*
+ * 가로 잘림(예: Lot No. 긴 값에서 앞글자 잘림):
+ * 본문 셀을 flex로 쓰면 .ag-cell-wrapper / .ag-cell-value 기본 min-width:auto 때문에
+ * 내용이 셀보다 넓을 때 밀려나고, 테마의 overflow:hidden에 왼쪽이 잘려 보일 수 있음.
+ */
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell .ag-cell-wrapper {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-row > .ag-cell .ag-cell-value {
+  min-width: 0;
+  overflow: visible !important;
+  text-overflow: clip !important;
+}
+
+.grid-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 15px;
+}
+
+.grid-toolbar-left {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.grid-toolbar-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.grid-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.ag-cell > button {
+  position:absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.btn-primary {
+  background: #ffffff;
+  color: #333333;
+  border: 1px solid #E6E7E9;
+} 
+
+.btn-secondary { 
+  background: #333333;
+  color: white;
+}
+.btn-sky {
+  background: #DCE8FF;
+  padding: 0 0.25rem;
+  height: 0.4rem;
+  border-radius: 5px;
+  font-size: 0.14rem;
+  font-weight: 600;
+  color: #014FE9;
+}
+
+.btn-warning {
+  background: #ffc107;
+  color: #212529;
+}
+
+.btn-warning:hover {
+  background: #e0a800;
+  transform: translateY(-1px);
+}
+.search-input {
+  padding: 8px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 250px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0,123,255,0.25);
+}
+
+.status-success {
+  color: #155724;
+  font-weight: bold;
+}
+
+.status-error {
+  color: #721c24;
+  font-weight: bold;
+}
+
+.status-warning {
+  color: #856404;
+  font-weight: bold;
+}
+
+.status-running {
+  color: #0c5460;
+  font-weight: bold;
+}
+
+.priority-high {
+  color: #721c24;
+  font-weight: bold;
+}
+
+.priority-medium {
+  color: #856404;
+  font-weight: bold;
+}
+
+.grid-status-bar {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #6c757d;
+  border: 1px solid #e9ecef;
+}
+
+/* 커스텀 디자인 */
+.ag-header, 
+.ag-advanced-filter-header {
+  background-color: #F4F5F8;
+  color: #7D829B;
+}
+.grid-toolbar {
+  box-sizing: border-box;
+}
+.grid-status-bar {
+  box-sizing: border-box;
+}
+.ag-paging-panel {
+  justify-content: center !important;
+}
+.ag-paging-panel {
+  padding-top: 0.35rem;
+}
+.ag-root-wrapper {
+  border: none !important;
+  overflow: initial !important;
+  height: calc(100dvh - 115px);
+}
+.ag-root-wrapper-body.ag-layout-normal {
+  border-radius: none;
+  border: none;
+}
+.ag-paging-panel {
+  border-top: none !important;
+}
+.ag-body {
+  text-align: center;
+}
+.ag-paging-panel {
+  position: relative;
+  color: #333333;
+}
+.ag-paging-row-summary-panel {
+  position:absolute;
+  right: 0;
+  color: #777777;
+}
+.search-input{
+  background-image: url("../../assets/images/icon-search.png");
+  background-repeat: no-repeat;
+  background-size: 15px;
+  background-position: right 8px center;
+  padding-right: 30px;
+}
+.ag-theme-quartz .ag-floating-filter-input .ag-input-field-input:not(input[type='date']){
+  background-image: url("../../assets/images/icon-search.png");
+  background-repeat: no-repeat;
+  background-size: 15px;
+  background-position: right 8px center;
+  padding-right: 30px;
+}
+.ag-icon-filter { display:none }
+.ag-paging-page-size {
+  position: absolute;
+  left: 0;
+}
+.grid-toolbar select {
+  /* 화살표 제거 (현대 브라우저) */
+  appearance: none;
+  -webkit-appearance: none; /* Safari/Chrome */
+  -moz-appearance: none;    /* Firefox */
+
+  /* 필요시 기본 배경 아이콘 제거 */
+  background-image: none;
+}
+
+.ag-header-cell:last-child .ag-header-cell-resize:after { background:none; width:0 }
+.ag-header-cell:last-child .ag-header-cell-resize { width:0 }
+
+/* 고정 블록에 열이 하나뿐이면 그 헤더 셀이 블록 안에서도 :last-child → 위 규칙이 눈금 제거. 스크롤 영역 경계 눈금 복구 */
+.lala-ag-grid.ag-theme-quartz .ag-pinned-left-header .ag-header-cell:last-child .ag-header-cell-resize {
+  width: 8px;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-pinned-left-header .ag-header-cell:last-child .ag-header-cell-resize::after {
+  width: var(--ag-header-column-resize-handle-width);
+  background-color: var(--ag-header-column-resize-handle-color);
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-pinned-right-header .ag-header-cell:last-child .ag-header-cell-resize {
+  width: 8px;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-pinned-right-header .ag-header-cell:last-child .ag-header-cell-resize::after {
+  width: var(--ag-header-column-resize-handle-width);
+  background-color: var(--ag-header-column-resize-handle-color);
+}
+
+.ag-theme-quartz .cell-wrap { white-space: normal;line-height:1.8 }
+.ag-theme-quartz.align-left .ag-body { text-align: left; }
+
+
+/* 헤더 */
+.ag-theme-quartz .ag-header {
+  background-color: #F4F5F9;
+}
+
+/* Column header typography — 디자인: Body / 14 / Medium (#7d829b) */
+.lala-ag-grid.ag-theme-quartz .ag-header-cell .ag-header-cell-text {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #7d829b;
+}
+
+/* 한 줄 헤더: 세로 중앙 (wrap/auto-height 헤더는 제외 — height:100%가 두 줄을 잘라냄) */
+.lala-ag-grid.ag-theme-quartz
+  .ag-header-cell:not(.ag-header-cell-auto-height):not(.ag-header-cell-wrap-text)
+  .ag-header-cell-comp-wrapper {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  min-height: 0;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-header-cell.ag-header-cell-auto-height .ag-header-cell-comp-wrapper,
+.lala-ag-grid.ag-theme-quartz .ag-header-cell.ag-header-cell-wrap-text .ag-header-cell-comp-wrapper {
+  display: flex;
+  align-items: flex-start;
+  height: auto;
+  min-height: unset;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-header-cell:not(.ag-header-cell-auto-height):not(.ag-header-cell-wrap-text) .ag-header-cell-label {
+  align-items: center;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-header-cell.ag-header-cell-auto-height .ag-header-cell-label,
+.lala-ag-grid.ag-theme-quartz .ag-header-cell.ag-header-cell-wrap-text .ag-header-cell-label {
+  align-items: flex-start;
+}
+
+.lala-ag-grid.ag-theme-quartz .ag-header-cell.ag-header-cell-wrap-text .ag-header-cell-text {
+  overflow: visible;
+  text-overflow: unset;
+}
+
+/* 헤더 가운데 정렬 */
+/* Quartz 테마 기준 — 두 줄 헤더는 라벨을 위에서부터 펼치고 가로만 가운데 */
+.ag-theme-quartz .ag-header-cell.hdr-center:not(.ag-header-cell-auto-height):not(.ag-header-cell-wrap-text) .ag-header-cell-label {
+  justify-content: center;   /* 텍스트(정렬/정렬아이콘 묶음)를 가운데로 */
+  align-items: center;
+}
+
+.ag-theme-quartz .ag-header-cell.hdr-center.ag-header-cell-auto-height .ag-header-cell-label,
+.ag-theme-quartz .ag-header-cell.hdr-center.ag-header-cell-wrap-text .ag-header-cell-label {
+  justify-content: center;
+  align-items: flex-start;
+}
+/* (필요시) 텍스트 자체도 확실히 가운데 */
+.ag-theme-quartz .ag-header-cell.hdr-center .ag-header-cell-text {
+  text-align: center;
+  width: 100%;
+  color: #7D829B;
+  font-weight: 500;
+}
+
+/* 체크박스 커스텀 디자인 s */
+.ag-checkbox-input-wrapper.ag-checked::after {
+  color: var(--lala-color-accent) !important;
+}
+/* 체크박스 커스텀 디자인 e */
+
+.lala-ag-grid .ag-body-viewport,
+.lala-ag-grid .ag-body-horizontal-scroll-viewport,
+.lala-ag-grid .ag-body-vertical-scroll-viewport,
+.lala-ag-grid .ag-center-cols-viewport {
+  scrollbar-width: thin;
+  scrollbar-color: #c7cce1 #f4f5f9;
+}
+
+.lala-ag-grid .ag-body-viewport::-webkit-scrollbar,
+.lala-ag-grid .ag-body-horizontal-scroll-viewport::-webkit-scrollbar,
+.lala-ag-grid .ag-body-vertical-scroll-viewport::-webkit-scrollbar,
+.lala-ag-grid .ag-center-cols-viewport::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.lala-ag-grid .ag-body-viewport::-webkit-scrollbar-track,
+.lala-ag-grid .ag-body-horizontal-scroll-viewport::-webkit-scrollbar-track,
+.lala-ag-grid .ag-body-vertical-scroll-viewport::-webkit-scrollbar-track,
+.lala-ag-grid .ag-center-cols-viewport::-webkit-scrollbar-track {
+  background: #f4f5f9;
+  border-radius: 999px;
+}
+
+.lala-ag-grid .ag-body-viewport::-webkit-scrollbar-thumb,
+.lala-ag-grid .ag-body-horizontal-scroll-viewport::-webkit-scrollbar-thumb,
+.lala-ag-grid .ag-body-vertical-scroll-viewport::-webkit-scrollbar-thumb,
+.lala-ag-grid .ag-center-cols-viewport::-webkit-scrollbar-thumb {
+  background: #c7cce1;
+  border-radius: 999px;
+  border: 2px solid #f4f5f9;
+}
+
+.lala-ag-grid .ag-body-viewport::-webkit-scrollbar-thumb:hover,
+.lala-ag-grid .ag-body-horizontal-scroll-viewport::-webkit-scrollbar-thumb:hover,
+.lala-ag-grid .ag-body-vertical-scroll-viewport::-webkit-scrollbar-thumb:hover,
+.lala-ag-grid .ag-center-cols-viewport::-webkit-scrollbar-thumb:hover {
+  background: #b0b6ce;
+}

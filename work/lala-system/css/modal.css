@@ -1,0 +1,85 @@
+/**
+ * Modal — dialog & bottom sheet patterns
+ */
+
+.lala-modal-demo {
+  position: relative;
+  min-height: 280px;
+  border-radius: var(--lala-radius-md);
+  overflow: hidden;
+  background: var(--lala-color-bg);
+}
+
+.lala-modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--lala-overlay);
+}
+
+.lala-modal-dialog {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(520px, 92%);
+  background: var(--lala-color-bg-surface);
+  border-radius: var(--lala-radius-lg);
+  border: 1px solid var(--lala-color-border);
+  padding: var(--lala-space-3xl);
+  box-shadow: var(--lala-shadow-sm);
+}
+
+.lala-modal-dialog__title {
+  margin: 0 0 var(--lala-space-sm);
+  font-size: var(--lala-font-size-lg);
+  font-weight: var(--lala-font-weight-bold);
+  color: var(--lala-color-text);
+}
+
+.lala-modal-dialog__body {
+  margin: 0 0 var(--lala-space-2xl);
+  font-size: var(--lala-font-size-base);
+  line-height: var(--lala-line-height-base);
+  color: var(--lala-color-text-muted);
+}
+
+.lala-modal-dialog__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--lala-space-sm);
+}
+
+.lala-modal-sheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 131px;
+  padding: 40px;
+  background: var(--lala-color-bg-surface);
+  border-top: 1px solid var(--lala-color-border);
+  box-shadow: var(--lala-shadow-modal);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--lala-space-lg);
+}
+
+.lala-modal-sheet__title {
+  margin: 0 0 var(--lala-space-sm);
+  font-size: var(--lala-font-size-lg);
+  font-weight: var(--lala-font-weight-bold);
+  color: var(--lala-color-text);
+}
+
+.lala-modal-sheet__desc {
+  margin: 0;
+  font-size: var(--lala-font-size-base);
+  color: var(--lala-color-text-muted);
+}
+
+.lala-modal-sheet__actions {
+  display: flex;
+  gap: var(--lala-space-sm);
+  flex-shrink: 0;
+}

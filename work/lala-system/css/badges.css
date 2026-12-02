@@ -1,0 +1,66 @@
+/**
+ * Badges & status pills
+ */
+
+.lala-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: var(--lala-radius-lg);
+  background: var(--lala-color-bg-badge);
+  color: var(--lala-color-badge-muted);
+  font-size: var(--lala-font-size-xs);
+  font-weight: var(--lala-font-weight-medium);
+  line-height: var(--lala-line-height-tight);
+}
+
+.lala-badge--signed {
+  background: var(--lala-color-badge-signed-bg);
+  color: var(--lala-color-badge-signed-text);
+}
+
+.lala-badge--meta {
+  padding: 10px var(--lala-space-xl);
+  height: auto;
+  border-radius: var(--lala-radius-pill);
+  background: var(--lala-color-bg-pill);
+  color: var(--lala-color-text-muted);
+  font-size: var(--lala-font-size-base);
+  font-weight: var(--lala-font-weight-semibold);
+  line-height: var(--lala-line-height-base);
+}
+
+.lala-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--lala-space-sm);
+  height: 32px;
+  padding: 0 var(--lala-space-md);
+  border: 1px solid var(--lala-color-border);
+  border-radius: var(--lala-radius-pill);
+  font-size: var(--lala-font-size-base);
+  font-weight: var(--lala-font-weight-medium);
+  color: var(--lala-color-text);
+  background: var(--lala-color-bg-surface);
+}
+
+.lala-status-pill__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.lala-status-pill__dot--active {
+  background: #2f76d2;
+}
+
+.lala-status-pill__dot--done {
+  background: #8bb53f;
+}
+
+.lala-status-pill__dot--pending {
+  background: #e86ed0;
+}

@@ -1,0 +1,45 @@
+/**
+ * Misc — icon utility, simple HTML table fallback
+ */
+
+.lala-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.lala-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--lala-color-border);
+  border-radius: var(--lala-radius-md);
+  overflow: hidden;
+  background: var(--lala-color-bg-surface);
+}
+
+.lala-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--lala-font-size-base);
+}
+
+.lala-table thead th {
+  padding: var(--lala-space-sm) var(--lala-space-lg);
+  font-weight: var(--lala-font-weight-medium);
+  color: var(--lala-color-text-muted);
+  text-align: left;
+  background: var(--lala-color-bg-label);
+  border-bottom: 1px solid var(--lala-color-border);
+}
+
+.lala-table tbody td {
+  padding: 11px var(--lala-space-lg);
+  color: var(--lala-color-text);
+  vertical-align: middle;
+  border-bottom: 1px solid var(--lala-color-border);
+}
+
+.lala-table tbody tr:last-child td {
+  border-bottom: none;
+}

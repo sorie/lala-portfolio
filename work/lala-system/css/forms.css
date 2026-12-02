@@ -1,0 +1,230 @@
+/**
+ * Lala Admin — horizontal form pattern
+ * Label column + control column rows inside a card.
+ */
+
+.lala-form-shell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lala-space-2xl);
+}
+
+.lala-form-card {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  border: 1px solid var(--lala-color-border);
+  border-radius: var(--lala-radius-md);
+  overflow: hidden;
+  background: var(--lala-color-bg-surface);
+}
+
+.lala-form-row {
+  display: flex;
+  align-items: stretch;
+  min-height: var(--lala-form-row-min-height);
+  border-bottom: 1px solid var(--lala-color-border);
+}
+
+.lala-form-row:last-child {
+  border-bottom: none;
+}
+
+.lala-form-row--multiline {
+  min-height: 220px;
+}
+
+.lala-form-label {
+  box-sizing: border-box;
+  flex: 0 0 var(--lala-label-col-width);
+  min-width: 0;
+  background: var(--lala-color-bg-label);
+  padding: var(--lala-space-sm) var(--lala-space-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--lala-space-xs);
+  font-size: var(--lala-font-size-base);
+  font-weight: var(--lala-font-weight-medium);
+  line-height: var(--lala-line-height-base);
+  color: var(--lala-color-text-muted);
+}
+
+.lala-form-control {
+  flex: 1;
+  min-width: 0;
+  padding: var(--lala-space-xs) var(--lala-space-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--lala-space-sm);
+  background: var(--lala-color-bg-surface);
+}
+
+.lala-form-control--top {
+  align-items: flex-start;
+}
+
+.lala-form-control > .lala-input,
+.lala-form-control > .lala-select-wrap,
+.lala-form-control > .lala-textarea-wrap {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.lala-form-row--multiline .lala-form-control {
+  align-items: stretch;
+}
+
+.lala-form-row--multiline .lala-textarea-wrap {
+  flex: 1 1 auto;
+  min-height: 128px;
+}
+
+.lala-form-control--wrap {
+  flex-wrap: wrap;
+}
+
+.lala-required {
+  color: var(--lala-color-error);
+}
+
+.lala-input {
+  box-sizing: border-box;
+  width: 100%;
+  height: var(--lala-control-height);
+  border: 1px solid var(--lala-color-border);
+  border-radius: var(--lala-radius-xs);
+  padding: 10px var(--lala-space-md);
+  font-size: var(--lala-font-size-base);
+  font-weight: var(--lala-font-weight-normal);
+  line-height: var(--lala-line-height-base);
+  color: var(--lala-color-text);
+  background: var(--lala-color-bg-input);
+  outline: none;
+}
+
+.lala-input::placeholder {
+  color: var(--lala-color-text-placeholder);
+  font-style: italic;
+  opacity: 1;
+}
+
+.lala-input:disabled,
+.lala-input[readonly]:not(.lala-input--picker) {
+  background: var(--lala-color-bg-input-disabled);
+  color: var(--lala-color-text-disabled);
+  cursor: default;
+}
+
+.lala-input:focus {
+  outline: 2px solid var(--lala-focus-ring-color);
+  border-color: var(--lala-focus-ring-color);
+}
+
+.lala-control-text {
+  margin: 0;
+  max-width: 100%;
+  font-size: var(--lala-font-size-base);
+  font-weight: var(--lala-font-weight-normal);
+  line-height: var(--lala-line-height-base);
+  color: var(--lala-color-text);
+  word-break: break-word;
+}
+
+.lala-textarea-wrap {
+  width: 100%;
+  min-height: 128px;
+  border: 1px solid var(--lala-color-border);
+  border-radius: var(--lala-radius-xs);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+  background: var(--lala-color-bg-input);
+}
+
+.lala-textarea-wrap:focus-within {
+  outline: 2px solid var(--lala-focus-ring-color);
+  border-color: var(--lala-focus-ring-color);
+}
+
+.lala-textarea {
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 0;
+  resize: vertical;
+  border: 0;
+  padding: var(--lala-space-md);
+  box-sizing: border-box;
+  font-size: var(--lala-font-size-base);
+  line-height: var(--lala-line-height-base);
+  color: var(--lala-color-text);
+  background: var(--lala-color-bg-input);
+  outline: none;
+}
+
+.lala-textarea::placeholder {
+  color: var(--lala-color-text-placeholder);
+  font-style: italic;
+  opacity: 1;
+}
+
+.lala-textarea-counter {
+  margin: 0;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: flex-end;
+  color: var(--lala-color-text-muted);
+  font-size: var(--lala-font-size-xs);
+  font-weight: var(--lala-font-weight-medium);
+  line-height: 1.3;
+  padding: var(--lala-space-md);
+}
+
+.lala-select-wrap {
+  display: block;
+  width: 100%;
+  height: var(--lala-control-height);
+  border-radius: var(--lala-radius-xs);
+  border: 1px solid var(--lala-color-border);
+  background-color: var(--lala-color-bg-input);
+  overflow: hidden;
+}
+
+.lala-select-wrap select {
+  appearance: none;
+  -webkit-appearance: none;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  padding: 0 34px 0 var(--lala-space-md);
+  font-size: var(--lala-font-size-base);
+  color: var(--lala-color-text);
+  cursor: pointer;
+}
+
+.lala-select-wrap select:invalid,
+.lala-select-wrap select.lala-select--placeholder {
+  color: var(--lala-color-text-placeholder);
+  font-style: italic;
+}
+
+.lala-select-wrap select option {
+  color: var(--lala-color-text);
+  font-style: normal;
+}
+
+@media (max-width: 720px) {
+  .lala-form-row {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .lala-form-label {
+    flex: none;
+    width: 100%;
+  }
+}

@@ -1,0 +1,233 @@
+/**
+ * Component catalog shell — docs navigation only (NOT product app sidebar)
+ */
+
+.lala-catalog {
+  display: flex;
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+  background: var(--lala-color-bg-sidebar);
+  color: var(--lala-color-text);
+}
+
+.lala-catalog-nav {
+  width: var(--lala-sidebar-width);
+  flex-shrink: 0;
+  align-self: stretch;
+  min-height: 0;
+  border-right: 1px solid var(--lala-color-border);
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: var(--lala-space-2xl) 0;
+  overscroll-behavior: contain;
+}
+
+.lala-catalog-nav__brand {
+  padding: 0 var(--lala-space-xl) var(--lala-space-2xl);
+  font-size: var(--lala-font-size-lg);
+  font-weight: var(--lala-font-weight-bold);
+  color: var(--lala-color-text-title);
+  line-height: 1.2;
+}
+
+.lala-catalog-nav__brand small {
+  display: block;
+  margin-top: var(--lala-space-xs);
+  font-size: var(--lala-font-size-xs);
+  font-weight: var(--lala-font-weight-normal);
+  color: var(--lala-color-text-muted);
+}
+
+.lala-catalog-nav__group {
+  margin-bottom: var(--lala-space-xl);
+}
+
+.lala-catalog-nav__label {
+  margin: 0;
+  padding: 0 var(--lala-space-xl) var(--lala-space-sm);
+  font-size: 11px;
+  font-weight: var(--lala-font-weight-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--lala-color-text-muted);
+}
+
+.lala-catalog-nav__item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: var(--lala-space-sm) var(--lala-space-xl);
+  border: 0;
+  border-left: 3px solid transparent;
+  background: transparent;
+  font-family: inherit;
+  font-size: var(--lala-font-size-base);
+  color: var(--lala-color-text-secondary);
+  cursor: pointer;
+  transition:
+    background var(--lala-transition-fast),
+    color var(--lala-transition-fast),
+    border-color var(--lala-transition-fast);
+}
+
+.lala-catalog-nav__item:hover {
+  background: var(--lala-color-bg);
+  color: var(--lala-color-text);
+}
+
+.lala-catalog-nav__item.is-active {
+  border-left-color: var(--lala-color-accent);
+  background: var(--lala-color-bg);
+  color: var(--lala-color-text);
+  font-weight: var(--lala-font-weight-semibold);
+}
+
+.lala-catalog-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: var(--lala-space-4xl);
+  background: var(--lala-color-bg);
+  overscroll-behavior: contain;
+}
+
+.lala-catalog-section {
+  display: none;
+  max-width: var(--lala-content-max);
+}
+
+.lala-catalog-section.is-active {
+  display: block;
+}
+
+.lala-catalog-section__title {
+  margin: 0 0 var(--lala-space-sm);
+  font-size: var(--lala-font-size-page);
+  font-weight: var(--lala-font-weight-bold);
+  line-height: var(--lala-line-height-tight);
+  letter-spacing: var(--lala-letter-spacing-title);
+  color: var(--lala-color-text-heading);
+}
+
+.lala-catalog-section__desc {
+  margin: 0 0 var(--lala-space-3xl);
+  font-size: var(--lala-font-size-base);
+  line-height: var(--lala-line-height-base);
+  color: var(--lala-color-text-muted);
+}
+
+.lala-catalog-preview {
+  background: var(--lala-color-bg-surface);
+  border: 1px solid var(--lala-color-border);
+  border-radius: var(--lala-radius-md);
+  padding: var(--lala-space-3xl);
+  margin-bottom: var(--lala-space-2xl);
+}
+
+.lala-catalog-preview + .lala-catalog-preview {
+  margin-top: var(--lala-space-lg);
+}
+
+.lala-catalog-preview__label {
+  margin: 0 0 var(--lala-space-lg);
+  font-size: var(--lala-font-size-xs);
+  font-weight: var(--lala-font-weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--lala-color-text-muted);
+}
+
+.lala-catalog-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--lala-space-sm);
+}
+
+.lala-catalog-spec {
+  margin: 0;
+  font-size: var(--lala-font-size-sm);
+  line-height: 1.6;
+  color: var(--lala-color-text-secondary);
+}
+
+.lala-catalog-spec code {
+  font-size: var(--lala-font-size-xs);
+  background: var(--lala-color-bg-pill);
+  padding: 2px 6px;
+  border-radius: var(--lala-radius-xs);
+}
+
+.lala-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--lala-space-md);
+}
+
+.lala-swatch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lala-space-xs);
+  font-size: 11px;
+  color: var(--lala-color-text-muted);
+}
+
+.lala-swatch__box {
+  width: 56px;
+  height: 40px;
+  border-radius: var(--lala-radius-xs);
+  border: 1px solid var(--lala-color-border);
+}
+
+.lala-swatch__box--border {
+  background: #ffffff;
+  border: 2px solid var(--lala-color-border);
+}
+
+.lala-type-sample--page {
+  margin: 0;
+  font-size: var(--lala-font-size-page);
+  font-weight: var(--lala-font-weight-bold);
+  letter-spacing: var(--lala-letter-spacing-title);
+  color: var(--lala-color-text-heading);
+}
+
+.lala-type-sample--section {
+  margin: 0;
+  font-size: var(--lala-font-size-2xl);
+  font-weight: var(--lala-font-weight-bold);
+  color: var(--lala-color-text-heading);
+}
+
+.lala-type-sample--body {
+  margin: var(--lala-space-sm) 0 0;
+  font-size: var(--lala-font-size-base);
+  color: var(--lala-color-text-secondary);
+}
+
+@media (max-width: 768px) {
+  .lala-catalog {
+    flex-direction: column;
+  }
+
+  .lala-catalog-nav {
+    width: 100%;
+    max-height: 42dvh;
+    border-right: 0;
+    border-bottom: 1px solid var(--lala-color-border);
+    padding: var(--lala-space-lg) 0;
+  }
+
+  .lala-catalog-main {
+    flex: 1;
+    min-height: 0;
+    padding: var(--lala-space-2xl);
+  }
+
+  .lala-catalog-section__title {
+    font-size: 28px;
+  }
+}

@@ -1,0 +1,149 @@
+/**
+ * Buttons — 3 primary intents from source admin UI
+ * Save #062a3a | Accent/Add #1a6aff | Modal #081225
+ */
+
+.lala-btn {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--lala-space-xs);
+  border-radius: var(--lala-radius-sm);
+  font-family: inherit;
+  font-weight: var(--lala-font-weight-medium);
+  letter-spacing: -0.1px;
+  cursor: pointer;
+  transition:
+    filter var(--lala-transition-fast),
+    border-color var(--lala-transition-fast),
+    background var(--lala-transition-fast);
+}
+
+.lala-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.lala-btn:focus-visible {
+  outline: 2px solid var(--lala-focus-ring-color);
+  outline-offset: 2px;
+}
+
+/* Form save — detail.btnSave */
+.lala-btn--save {
+  min-width: 160px;
+  height: var(--lala-control-height-lg);
+  padding: 0 var(--lala-space-lg);
+  border: none;
+  background: var(--lala-color-action);
+  color: var(--lala-color-text-inverse);
+  font-size: var(--lala-font-size-md);
+}
+
+.lala-btn--save:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+/* List add / CTA — addButton */
+.lala-btn--accent {
+  height: var(--lala-control-height);
+  padding: var(--lala-space-md) var(--lala-space-lg);
+  border: 0;
+  background: var(--lala-color-accent);
+  color: var(--lala-color-on-accent);
+  font-size: var(--lala-font-size-base);
+  font-weight: var(--lala-font-weight-medium);
+}
+
+.lala-btn--accent:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+/* Modal primary */
+.lala-btn--modal-primary {
+  width: 160px;
+  height: var(--lala-control-height-lg);
+  border: 0;
+  background: var(--lala-color-action-modal);
+  color: var(--lala-color-text-inverse);
+  font-size: var(--lala-font-size-md);
+}
+
+.lala-btn--modal-primary:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+.lala-btn--secondary {
+  min-width: 160px;
+  height: var(--lala-control-height-lg);
+  padding: 0 var(--lala-space-lg);
+  border: 1px solid var(--lala-color-border-strong);
+  background: var(--lala-color-bg-surface);
+  color: var(--lala-color-text-secondary);
+  font-size: var(--lala-font-size-md);
+}
+
+.lala-btn--secondary:hover:not(:disabled) {
+  border-color: #9aa1bc;
+  background: #fafbfc;
+}
+
+.lala-btn--danger {
+  min-width: 160px;
+  height: var(--lala-control-height-lg);
+  padding: 0 var(--lala-space-lg);
+  border: 1px solid var(--color-danger);
+  background: var(--lala-color-bg-surface);
+  color: var(--color-danger);
+  font-size: var(--lala-font-size-md);
+}
+
+.lala-btn--danger:hover:not(:disabled) {
+  background: var(--color-danger-bg);
+}
+
+.lala-btn--upload {
+  min-width: 120px;
+  height: var(--lala-control-height);
+  padding: 0 var(--lala-space-lg);
+  border: 1px solid var(--lala-color-border-strong);
+  background: var(--lala-color-bg-surface);
+  color: var(--lala-color-text-secondary);
+  font-size: var(--lala-font-size-base);
+}
+
+.lala-btn--upload:hover:not(:disabled) {
+  border-color: #9aa1bc;
+  background: #fafbfc;
+}
+
+.lala-btn--xs {
+  height: var(--lala-control-height-sm);
+  padding: 0 10px;
+  border: 1px solid var(--lala-color-border-strong);
+  background: var(--lala-color-bg-surface);
+  color: var(--lala-color-text-secondary);
+  font-size: var(--lala-font-size-sm);
+  border-radius: var(--lala-radius-xs);
+}
+
+.lala-btn--xs:hover:not(:disabled) {
+  border-color: #9aa1bc;
+  background: #fafbfc;
+}
+
+.lala-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--lala-space-lg);
+  flex-wrap: wrap;
+}
+
+.lala-form-footer__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--lala-space-sm);
+  flex-wrap: wrap;
+}
