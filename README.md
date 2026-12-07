@@ -21,6 +21,8 @@ python3 -m http.server 5173
 
 | Work | URL |
 |------|-----|
+| 신술목학교 웹진 | 표지 이미지만 (`images/sinsulmok-webzine-cover.jpg`) — 링크 없음 |
+| 신술목학교 홈페이지 | https://daummaji-web.vercel.app |
 | Lala Admin | `/work/lala-system/preview/` (이 레포에 포함 → 배포 시 같이 공개) |
 | lalaland | https://lalaland-zeta.vercel.app |
 | 파당요가 | https://padang-yoga.vercel.app |
@@ -50,3 +52,15 @@ css/styles.css
 work/lala-system/   # admin catalog (css, tokens, icons, preview)
 README.md
 ```
+
+## 문의 폼 (Contact)
+
+폼은 `api/contact.js`(Vercel 서버리스 함수)로 보내지고, [Resend](https://resend.com)로 메일을 전송합니다.
+
+1. Resend에 **받을 메일 주소와 같은 계정**으로 가입 → API Keys에서 키 발급
+2. Vercel 프로젝트 → Settings → Environment Variables
+   - `RESEND_API_KEY` = 발급받은 키
+   - `CONTACT_TO` = 받을 메일 주소
+3. 다시 배포 (환경 변수는 재배포 후 적용)
+
+로컬에서 폼까지 테스트하려면 `python3 -m http.server` 대신 `vercel dev`를 사용하세요 (`.env.local`에 같은 변수).
