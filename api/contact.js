@@ -26,7 +26,7 @@ module.exports = async function handler(req, res) {
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO;
   if (!apiKey || !to) {
-    return res.status(500).json({ success: false, message: "Mail is not configured" });
+    return res.status(500).json({ success: false, message: "메일 설정(RESEND_API_KEY, CONTACT_TO)이 아직 없어요." });
   }
 
   const body = readBody(req);

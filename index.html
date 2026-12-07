@@ -1166,7 +1166,8 @@
             })
             .catch(function (err) {
               console.warn("[contact-form]", err.message);
-              status.textContent = "전송에 실패했어요. 잠시 후 다시 시도하거나 메일로 보내주세요.";
+              status.textContent = "전송에 실패했어요. 잠시 후 다시 시도하거나 메일로 보내주세요." +
+                (/[가-힣]/.test(err.message) ? " (" + err.message + ")" : "");
               status.dataset.state = "error";
             })
             .finally(function () {

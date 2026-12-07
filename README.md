@@ -10,7 +10,7 @@ https://lala-portfolio.vercel.app
 
 ```bash
 cd /Users/lala/Developer/lala-portfolio
-python3 -m http.server 5173
+node scripts/dev-server.js   # 정적 파일 + /api/contact
 # http://localhost:5173
 # Admin catalog: http://localhost:5173/work/lala-system/preview/
 ```
@@ -63,4 +63,4 @@ README.md
    - `CONTACT_TO` = 받을 메일 주소
 3. 다시 배포 (환경 변수는 재배포 후 적용)
 
-로컬에서 폼까지 테스트하려면 `python3 -m http.server` 대신 `vercel dev`를 사용하세요 (`.env.local`에 같은 변수).
+로컬에서는 `node scripts/dev-server.js`가 `.env.local`의 같은 변수를 읽어 폼까지 동작합니다.
